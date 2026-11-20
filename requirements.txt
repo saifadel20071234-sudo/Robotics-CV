@@ -1,0 +1,25 @@
+# Core Computer Vision & Image Processing
+opencv-python>=4.8.0
+numpy>=1.23.0
+Pillow>=9.5.0
+
+# Barcode & DataMatrix Decoding
+pyzbar>=0.1.9
+pylibdmtx>=0.1.10
+
+# OCR & Text Processing
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+rapidfuzz>=3.0.0
+
+# Dashboard & Web UI
+streamlit>=1.30.0
+plotly>=5.15.0
+pandas>=2.0.0
+
+# Hardware & Serial Communication
+pyserial>=3.5
+
+# Testing & Quality
+pytest>=7.4.0
+flake8>=6.1.0
