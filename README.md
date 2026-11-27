@@ -1,126 +1,50 @@
 <div align="center">
 
-# 🤖 MedScan: Smart Medicine Inspection & Sorting Station
-### Automated Pharmaceutical Packaging Verification, AI Vision & Robotic Sorting System
-*(محطة فحص وفرز الأدوية الذكية بتقنيات الرؤية الحاسوبية والروبوتات)*
+# 🤖 PharmaSort (فارما سورت): Autonomous Medicine Inspection & Sorting Station
+### Standalone Cyber-Physical Pharmaceutical Inspection, AI Vision & 3-Axis Robotic Sorting System
+*(محطة فحص وفرز الأدوية الذكية المستقلة بتقنيات الرؤية الحاسوبية والروبوتات)*
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
+[![Compute](https://img.shields.io/badge/Compute-Raspberry%20Pi%205%20(4GB)-C51A4A.svg?logo=raspberry-pi&logoColor=white)](https://www.raspberrypi.com/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8.svg?logo=opencv&logoColor=white)](https://opencv.org/)
-[![PaddleOCR](https://img.shields.io/badge/PaddleOCR-Deep%20Learning%20OCR-red.svg)](https://github.com/PaddlePaddle/PaddleOCR)
-[![Microcontroller](https://img.shields.io/badge/Firmware-ESP32%20%2F%20Arduino-00979D.svg?logo=arduino&logoColor=white)](https://www.arduino.cc/)
-[![Project Status](https://img.shields.io/badge/Status-Active%20Development-success.svg)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![YOLO + OCR](https://img.shields.io/badge/AI-YOLOv8n%20NCNN%20%2B%20PaddleOCR-orange.svg)](https://github.com/PaddlePaddle/PaddleOCR)
+[![Controller](https://img.shields.io/badge/Firmware-Arduino%20Mega%202560-00979D.svg?logo=arduino&logoColor=white)](https://www.arduino.cc/)
+[![Status](https://img.shields.io/badge/Status-v2.0%20Spec%20Finalized-success.svg)](#)
 
 <br/>
 
-<img src="assets/system_overview.jpg" alt="Smart Medicine Inspection & Sorting Station Concept" width="100%" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+<img src="assets/pharmasort_enclosed_xyz_blueprint.png" alt="PharmaSort 60x60x60cm Enclosed 3-Axis Vision-Guided Architecture" width="100%" style="border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
 
 <br/>
 
-**An intelligent, autonomous cyber-physical robotic workcell designed to inspect pharmaceutical packaging, extract expiry dates, prices, batch numbers, and barcodes/DataMatrix using computer vision and deep learning, and automatically segregate valid medicines from expired or unreadable items.**
-
----
+**A standalone, fully enclosed (`60 × 60 × 60 cm`) autonomous robotic inspection cell powered by an embedded `Raspberry Pi 5 (4GB)` and `Arduino Mega 2560`. Using vision-guided `3-Axis (X-Y-Z)` picking, a belt-driven `360°` rotary stage, grazing illumination, and `YOLOv8n + PaddleOCR`, PharmaSort inspects Egyptian pharmaceutical cartons and routes them into Valid or Expired/Review bins with a live Wi-Fi Streamlit Dashboard.**
 
 </div>
 
+---
+
 ## 📌 Executive Summary | نبذة عن المشروع
 
-In hospitals, pharmacies, and pharmaceutical distribution hubs, manual inspection of drug expiry dates and batch records is repetitive, prone to human error, and labor-intensive. Overlooked expired drugs pose severe risks to patient safety, while manual logging slows inventory auditing.
+Manual expiry verification across local medicine cartons in pharmacies and distribution centers is slow and error-prone—especially on Egyptian packaging where expiration dates are printed via inkjet, dot-matrix, or blind debossed stamps without GS1 DataMatrix barcodes.
 
-**MedScan (Robotics-CV)** solves this challenge by integrating:
-1. **Robotic Pick-and-Place**: Pneumatic vacuum suction mechanism to handle delicate medicine cartons without structural damage.
-2. **360° Inspection Stage**: Rotary platform that exposes carton faces to high-resolution imaging under controlled multi-angle lighting.
-3. **Hybrid AI Vision Pipeline**: Sub-second decoding of **GS1 DataMatrix (2D)** and **EAN-13 (1D)** barcodes, coupled with **Deep Learning OCR** for dot-matrix and debossed (embossed) expiry dates.
-4. **Automated Dual-Bin Sorting**: Autonomous routing of approved medicine to the **Valid Bin (Green)** and expired/flagged units to the **Rejected Bin (Red)**.
-5. **Real-time Central Dashboard**: Live monitoring interface logging inspected units, batch metrics, and inventory alerts to an auditable database.
-
----
-
-## 🎯 Key Features & Capabilities
-
-- 🔄 **Full Carton Visibility**: Continuous 360° rotary motion ensures inspection of sides and top surfaces where manufacturing data is imprinted.
-- ⚡ **Dual-Track Decoding Pipeline**:
-  - **Fast Track (GS1 DataMatrix)**: Instant extraction of GTIN, Expiration Date (`YYMMDD`), Lot Number, and Serial Number in under `50ms`.
-  - **Deep OCR Fallback**: Dedicated text detection and recognition for medicine cartons relying strictly on legacy inkjet or blind debossing.
-- 💡 **Shadow-Enhanced Deboss Optics**: Directional grazing lighting to cast readable micro-shadows inside colorless embossed/debossed expiry stamps on cardboard.
-- 🛡️ **Zero-False-Pass Philosophy**: Any box with degraded, ambiguous, or unconfirmed expiration data is flagged for manual secondary review rather than passed through.
-- 📊 **Auditable Cloud/Local Dashboard**: Live webcam overlay with bounding boxes, real-time statistics, inspection history, and exportable CSV/Excel reports.
+**PharmaSort (فارما سورت)** solves this end-to-end as a **100% standalone unit** (no external laptop required):
+1. **Vision-Guided 3-Axis Pick & Place**: Top overhead USB camera detects box coordinates `(u, v)` on a large `25 × 40 cm` 2D infeed tray, converts them via `Homography` to `(X_mm, Y_mm)`, and commands a `4-side perimeter X-Y-Z` gantry with a spring-compliant vacuum cup to pick each carton.
+2. **Belt-Driven 360° Rotary Inspection Stage**: Steps cartons `4 × 90°` under directional **`15°–20°` grazing LED lighting** while a manual-focus macro lateral camera captures crisp side views.
+3. **2-Stage Edge AI Pipeline (No Barcode Dependency)**: **`YOLOv8n (NCNN)`** locates and crops exact `drug_name` and `expiry_area` ROIs, feeding **`PaddleOCR Mobile (ONNX)` + Regex + RapidFuzz** running natively on `Raspberry Pi OS Lite (64-bit)`.
+4. **Fail-Safe Automated Sorting**: Approved cartons route to the **Green Valid Bin**; expired or low-confidence (`< 70%`) cartons route to the **Red Expired/Review Bin**.
+5. **Wireless Local Dashboard**: Hosted directly on the Raspberry Pi 5 over a local Wi-Fi Hotspot (`Streamlit + SQLite3`), accessible from any smartphone or laptop browser.
 
 ---
 
-## 📐 System Architecture & Workflow
+## 📐 Final System Specifications (`v2.0`)
 
-```mermaid
-flowchart TD
-    subgraph Mechanical_Layer [1. Handling & Actuation]
-        A[Infeed Tray / صينية التغذية] -->|Pneumatic Vacuum Pick| B[Cartesian / SCARA Arm]
-        B -->|Place Box| C[360° Rotary Inspection Stage]
-    end
-
-    subgraph Vision_Layer [2. Computer Vision & AI]
-        C -->|Synchronized Rotation| D[Camera & Controlled Lighting]
-        D --> E{GS1 DataMatrix / Barcode?}
-        E -->|Found| F[Direct GS1 Decode: GTIN, Exp, Batch]
-        E -->|Not Found / Degraded| G[Deep Learning OCR Engine]
-        G --> H[Regex & Fuzzy Date/Price Normalizer]
-    end
-
-    subgraph Decision_Layer [3. Decision & Sorting]
-        F --> I{Validation Engine: Today vs Exp Date}
-        H --> I
-        I -->|Valid Medicine| J[Bin 1: Approved - Green]
-        I -->|Expired / Unreadable| K[Bin 2: Expired / Review - Red]
-    end
-
-    subgraph Management_Layer [4. Telemetry & Telematics]
-        I --> L[(Database / Inventory Log)]
-        L --> M[Real-time Streamlit / Web Dashboard]
-    end
-```
-
----
-
-## 🔬 Hardware & Mechatronics Specifications
-
-| Subsystem | Components | Function |
-| :--- | :--- | :--- |
-| **Manipulator / Gantry** | 2-Axis / Cartesian linear rails, NEMA 17 Stepper Motors, A4988 / TMC drivers | Precision X-Z movement transferring cartons between feeder, stage, and bins |
-| **Pneumatic Gripper** | 12V Micro Vacuum Pump, 2-Way Quick Exhaust Solenoid Valve, Bellows Silicone Suction Cup | Soft carton suction with zero residual vacuum release delay |
-| **Rotary Stage** | 360° Turntable driven by MG996R Metal-Gear Servo or geared stepper | Controlled angular stepping during vision capture |
-| **Optics & Illumination** | High-Definition USB Camera (Manual Focus / Macro Lens) + Grazing LED Strips | Consistent focal plane with low-angle lighting to reveal embossed expiry text |
-| **Enclosure & Frame** | 2020 / 3030 T-slot Aluminum Extrusions, Acrylic safety panels | Rigid vibration-free chassis shielding external ambient light fluctuations |
-| **Controller** | ESP32 / Arduino Uno communicating over High-Speed Serial | Executes G-code/JSON commands received from the Python host controller |
-
----
-
-## 🧠 AI & Vision Pipeline Details
-
-```
-Input Frame ───► Preprocessing (Contrast/CLAHE)
-                      │
-           ┌──────────┴──────────┐
-           ▼                     ▼
-   [2D DataMatrix / Barcode]   [Text Detection (YOLO / PaddleOCR)]
-           │                     │
-   (pylibdmtx / pyzbar)       [Text Recognition (CRNN / SVTR)]
-           │                     │
-           ▼                     ▼
-     Decoded Metadata       Regex Parsing: EXP / BATCH / PRICE
-           │                     │
-           └──────────┬──────────┘
-                      ▼
-            Fuzzy Drug Database Match
-                      ▼
-           Decision: VALID or EXPIRED
-```
-
-1. **Barcode / 2D DataMatrix Parsing**: Reads standard pharmaceutical GS1 formats:
-   - `(01)`: Global Trade Item Number (GTIN)
-   - `(17)`: Expiration Date (`YYMMDD`)
-   - `(10)`: Batch / Lot Code
-   - `(21)`: Unique Serial Identifier
-2. **OCR Parsing Engine**: Employs `PaddleOCR` / `EasyOCR` coupled with regex heuristics to isolate varying expiry formats (`MM/YYYY`, `MM-YY`, `EXP: DD/MM/YY`).
-3. **Database Validation**: Cross-references recognized trade names with internal pharmaceutical records via fuzzy string matching (`RapidFuzz`).
+- **Total Footprint (`W × D × H`):** **`60 × 60 × 60 cm`** (`600 × 600 × 600 mm`)
+  - **Lower Enclosed Electrical & Compute Bay:** `60 × 60 × 10 cm` (`12V 20A SMPS`, `RPi 5 4GB + Active Cooler + 27W PSU`, `Arduino Mega + RAMPS 1.5`, `4–5x DRV8825`, dual cooling fans, `E-Stop`)
+  - **Upper Acrylic Inspection Chamber:** `60 × 60 × 50 cm` (clear acrylic enclosure with front-access door)
+- **Gantry Travel:** `X = 50 cm` | `Y = 48 cm` | `Z = 20 cm` (`T8 Lead Screw` + compliant vacuum gripper + cable management)
+- **Documentation:**
+  - Full Updated Specification (Arabic): [PHARMASORT_MASTER_SPEC_V2.md](docs/PHARMASORT_MASTER_SPEC_V2.md)
+  - Printable PDF Guide: [PharmaSort_Master_Spec_V2.pdf](docs/PharmaSort_Master_Spec_V2.pdf)
 
 ---
 
@@ -128,95 +52,40 @@ Input Frame ───► Preprocessing (Contrast/CLAHE)
 
 ```plaintext
 Robotics-CV/
-├── assets/                  # Diagrams, concept renders, and visual assets
-│   └── system_overview.jpg  # Workcell concept schematic
-├── src/                     # Core host application (Python)
-│   ├── vision/              # Image capture, preprocessing, and camera drivers
-│   ├── ai/                  # OCR models, GS1 decoders, and regex parsers
-│   ├── controller/          # Serial communication interface with microcontroller
-│   └── utils/               # Helpers, logging, and database connectors
-├── firmware/                # Embedded firmware (Arduino / ESP32 C++)
-│   └── medscan_firmware/    # Stepper, servo, and solenoid pneumatic controller
-├── dashboard/               # Real-time monitoring UI (Streamlit / Web)
-│   └── app.py               # Live telemetry, inspection stream, and logs
-├── tests/                   # Unit tests and vision pipeline benchmarks
-├── docs/                    # Technical documentation, schematics, and pinouts
-├── requirements.txt         # Python dependencies
-└── README.md                # Project documentation
+├── assets/
+│   ├── pharmasort_enclosed_xyz_blueprint.png  # v2.0 60x60x60cm Full Architecture
+│   ├── medscan_xyz_gantry_mechanism.png       # 3-Axis X-Y-Z Gantry Breakdown
+│   ├── team1_karim_scope.jpg                  # Team 1 Deliverables (Sec 1 & 7)
+│   ├── team2_reda_scope.jpg                   # Team 2 Deliverables (Sec 2 & 6)
+│   ├── team3_ziad_scope.jpg                   # Team 3 Deliverables (Sec 3 & 8)
+│   └── team4_amir_scope.png                   # Team 4 Deliverables (Sec 4 & 5)
+├── src/                                       # Host Python application (runs on RPi 5)
+│   ├── vision/                                # Dual USB UVC cameras, Homography, CLAHE
+│   ├── ai/                                    # YOLOv8n NCNN + PaddleOCR ONNX + Regex
+│   └── control/                               # Serial orchestrator & SQLite state machine
+├── firmware/                                  # Arduino Mega 2560 AccelStepper firmware
+├── dashboard/                                 # Streamlit live Wi-Fi dashboard
+├── docs/                                      # Master specs & printable PDFs
+├── scripts/                                   # Documentation & PDF build utilities
+├── tests/                                     # Unit tests & vision benchmarks
+└── requirements.txt
 ```
 
 ---
 
-## 🚀 Getting Started
+## 👥 Team & Work Breakdown (21 Members — 4 Hybrid Sub-Teams)
 
-### 1. Prerequisites
-- **Python**: `>= 3.10`
-- **Operating System**: Linux (Ubuntu 20.04/22.04), Windows 10/11, or macOS
-- **Hardware**: USB Webcam (1080p recommended), Arduino/ESP32 (for hardware-in-the-loop)
+Each of the 4 teams under Team Leader **Saif Adel** owns **1 Hardware Section + 1 Software Section**:
 
-### 2. Installation
-```bash
-# 1. Clone the repository
-git clone https://github.com/saifadel20071234-sudo/Robotics-CV.git
-cd Robotics-CV
-
-# 2. Create and activate a virtual environment
-python -m venv venv
-# On Windows:
-venv\Scripts\activate
-# On Linux/macOS:
-source venv/bin/activate
-
-# 3. Install core dependencies
-pip install -r requirements.txt
-```
-
-### 3. Running the Simulation / Vision Test
-```bash
-# Run standalone computer vision pipeline on sample carton images
-python src/vision_test.py --input sample_box.jpg
-
-# Launch the live monitoring dashboard
-streamlit run dashboard/app.py
-```
+| Team | Hardware Responsibility | Software / AI Responsibility |
+| :--- | :--- | :--- |
+| **Team 1 (Karim)** | **Sec 1:** Enclosed `60×60×60` Chassis, `10 cm` Base & `4-Side X-Y-Z` Gantry | **Sec 7:** `YOLOv8n (NCNN)` + `PaddleOCR Mobile (ONNX)` + Expiry Decision |
+| **Team 2 (Reda)** | **Sec 2:** `12V/6V` Vacuum Pump, Solenoid Valve, Pressure Sensor & Cable Routing | **Sec 6:** Dual `1080p Manual Focus` Cameras + `Pixel-to-mm` Homography + Preprocessing |
+| **Team 3 (Ziad)** | **Sec 3:** Belt-Driven `360°` Turntable, `25×40 cm` 2D Tray & Dual Sorting Bins | **Sec 8:** `RPi 5 Lite OS` Setup, Orchestrator State Machine, `SQLite3` & Wi-Fi `Streamlit` |
+| **Team 4 (Amir)** | **Sec 4:** `12V 20A` Power Bay, `RPi 5` Power, Cooling Fans, Drivers & `15°–20°` LEDs | **Sec 5:** `Arduino Mega` Firmware (`AccelStepper`) & `CMD_PICK_AT <X>,<Y>` Protocol |
 
 ---
 
-## 👥 Team & Work Breakdown (25 Members Structure)
+## 📄 License
 
-To execute this multidisciplinary project efficiently across 25 team members, tasks are partitioned into 4 core sub-teams under project leadership:
-
-- ⚙️ **Mechanical & Structural Team (6-7 Members)**:
-  - Chassis fabrication (Aluminum extrusion frame & acrylic casing).
-  - Vacuum suction end-effector and pneumatic routing.
-  - 360° Rotary stage mechanical integration.
-- ⚡ **Electronics & Embedded Systems Team (4-5 Members)**:
-  - Microcontroller firmware (ESP32/Arduino) and motor drivers.
-  - Sensor integration (Pressure switch, home optical endstops).
-  - Power distribution unit (12V / 5V rail stabilization).
-- 👁️ **Computer Vision & AI Team (7-8 Members)**:
-  - Dataset collection and annotation (diverse pharmaceutical cartons).
-  - GS1 DataMatrix and barcode recognition pipeline.
-  - OCR tuning and debossed text detection algorithms.
-- 💻 **Software & Integration Team (4-5 Members)**:
-  - Streamlit / Web real-time telemetry dashboard.
-  - SQLite / PostgreSQL inventory database logging.
-  - Serial protocol bridging Python host with embedded hardware.
-
----
-
-## 📜 Roadmap & Milestones
-
-- [x] Project Brief & Concept Mechanical Design
-- [x] Initial Repository Architecture & Team Task Allocation
-- [ ] Vision Pipeline MVP (GS1 Decoding + OCR on golden samples)
-- [ ] Gantry and Suction Pneumatics Prototype Testing
-- [ ] Real-time Streamlit Dashboard with Mocked Data
-- [ ] Microcontroller Serial Protocol Handshake
-- [ ] Full System Integration & Benchmarking (Target: `<15s` per carton)
-
----
-
-## 📄 License & Attribution
-
-This project is developed as part of an engineering research and robotics development initiative. Distributed under the **MIT License**. See `LICENSE` for details.
+Distributed under the **MIT License**.
