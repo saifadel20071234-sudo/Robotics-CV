@@ -45,9 +45,11 @@ Manual expiry verification across local medicine cartons in pharmacies and distr
   - `IR Sensor` + `Entry/Exit Pusher Servo`
   - `360° Rotary Turntable` with **Side `RPi Camera Module 3 (12MP HDR)`** (expiry date) + **Top `Logitech C920/C922 Pro`** (front box data)
   - `Sorting Diverter Gate` (Right: Expired | Left: Not Expired)
-- **Documentation:**
+- **Documentation & Blueprints:**
   - Full Updated Specification (Arabic): [PHARMASORT_MASTER_SPEC_V3.md](docs/PHARMASORT_MASTER_SPEC_V3.md)
   - Printable PDF Guide: [PharmaSort_Master_Spec_V3.pdf](docs/PharmaSort_Master_Spec_V3.pdf)
+  - Conveyor Internal Cutaway Diagram: [conveyor_internal_mechanism.png](assets/conveyor_internal_mechanism.png)
+  - Y-Chute Sorting Diverter Diagram: [sorting_diverter_mechanism.png](assets/sorting_diverter_mechanism.png)
 
 ---
 
