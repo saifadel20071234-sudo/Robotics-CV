@@ -43,7 +43,7 @@ Manual expiry verification across local medicine cartons in pharmacies and distr
 - **Transport & Kinematics:**
   - `Conveyor Belt 1` (Infeed) & `Conveyor Belt 2` (Outfeed) — bidirectional capability
   - `IR Sensor` + `Entry/Exit Pusher Servo`
-  - `360° Rotary Turntable` with `Top Camera` + `Side/Bottom Camera`
+  - `360° Rotary Turntable` with **Side `RPi Camera Module 3 (12MP HDR)`** (expiry date) + **Top `Logitech C920/C922 Pro`** (front box data)
   - `Sorting Diverter Gate` (Right: Expired | Left: Not Expired)
 - **Documentation:**
   - Full Updated Specification (Arabic): [PHARMASORT_MASTER_SPEC_V3.md](docs/PHARMASORT_MASTER_SPEC_V3.md)
