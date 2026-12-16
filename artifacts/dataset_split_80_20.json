@@ -1,0 +1,1569 @@
+{
+  "seed": 42,
+  "test_ratio": 0.2,
+  "num_classes": 44,
+  "num_train": 171,
+  "num_test": 45,
+  "classes": [
+    "adwiflam",
+    "alphintern",
+    "anallerge",
+    "ator",
+    "bi_alcofan",
+    "bi_profenid",
+    "bone_care",
+    "brufen",
+    "cal_preg",
+    "cardura",
+    "cetal",
+    "chromitron",
+    "cinacalcet",
+    "coloverin_a",
+    "coloverin_d",
+    "congestal",
+    "dantrelax",
+    "delarex",
+    "dogmatil",
+    "dosin",
+    "examide",
+    "farofiga",
+    "flamotal",
+    "forbudes",
+    "ganaton",
+    "hostacortin",
+    "limitless_magnesium",
+    "lornoxicam",
+    "marcal",
+    "multi_relax",
+    "neurovit",
+    "nitroderm_tts_10",
+    "protofix",
+    "rani_f",
+    "rhinopro",
+    "rositor",
+    "rowachol",
+    "ryaltris",
+    "tavacin",
+    "thrombex",
+    "ticanase",
+    "unsiatem",
+    "visceralgine",
+    "zurcal"
+  ],
+  "train_samples": [
+    {
+      "path": "d:\\medicine\\adwiflam\\photo_2026-12-13_03-31-50.jpg",
+      "class_id": "adwiflam",
+      "class_idx": 0,
+      "folder_name": "adwiflam",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\adwiflam\\photo_2026-12-13_03-31-52.jpg",
+      "class_id": "adwiflam",
+      "class_idx": 0,
+      "folder_name": "adwiflam",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\adwiflam\\photo_2026-12-13_03-31-58.jpg",
+      "class_id": "adwiflam",
+      "class_idx": 0,
+      "folder_name": "adwiflam",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\adwiflam\\photo_2026-12-13_03-31-48.jpg",
+      "class_id": "adwiflam",
+      "class_idx": 0,
+      "folder_name": "adwiflam",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\1.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\3.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\5.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\6.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\2.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\anallerge\\photo_2026-12-13_03-39-37.jpg",
+      "class_id": "anallerge",
+      "class_idx": 2,
+      "folder_name": "anallerge",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\anallerge\\photo_2026-12-13_03-39-42.jpg",
+      "class_id": "anallerge",
+      "class_idx": 2,
+      "folder_name": "anallerge",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\ator\\3.jpeg",
+      "class_id": "ator",
+      "class_idx": 3,
+      "folder_name": "ator",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\ator\\1.jpeg",
+      "class_id": "ator",
+      "class_idx": 3,
+      "folder_name": "ator",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\ator\\4.jpeg",
+      "class_id": "ator",
+      "class_idx": 3,
+      "folder_name": "ator",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-alcofan\\photo_2026-12-13_03-36-55.jpg",
+      "class_id": "bi_alcofan",
+      "class_idx": 4,
+      "folder_name": "bi-alcofan",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-alcofan\\photo_2026-12-13_03-36-50.jpg",
+      "class_id": "bi_alcofan",
+      "class_idx": 4,
+      "folder_name": "bi-alcofan",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-profenid\\photo_2026-12-13_03-17-34.jpg",
+      "class_id": "bi_profenid",
+      "class_idx": 5,
+      "folder_name": "bi-profenid",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-profenid\\photo_2026-12-13_03-17-29.jpg",
+      "class_id": "bi_profenid",
+      "class_idx": 5,
+      "folder_name": "bi-profenid",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-profenid\\photo_2026-12-13_03-17-23.jpg",
+      "class_id": "bi_profenid",
+      "class_idx": 5,
+      "folder_name": "bi-profenid",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-profenid\\photo_2026-12-13_03-17-26.jpg",
+      "class_id": "bi_profenid",
+      "class_idx": 5,
+      "folder_name": "bi-profenid",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\bone care\\2.jpeg",
+      "class_id": "bone_care",
+      "class_idx": 6,
+      "folder_name": "bone care",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\bone care\\1.jpeg",
+      "class_id": "bone_care",
+      "class_idx": 6,
+      "folder_name": "bone care",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\bone care\\4.jpeg",
+      "class_id": "bone_care",
+      "class_idx": 6,
+      "folder_name": "bone care",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-27.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-32.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-23.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-30.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-35.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\4.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\1.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\2.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\6.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\3.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-57-55.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-58-05.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-58-02.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-58-09.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-57-53.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cetal\\photo_2026-12-13_03-16-10.jpg",
+      "class_id": "cetal",
+      "class_idx": 10,
+      "folder_name": "cetal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cetal\\photo_2026-12-13_03-16-07.jpg",
+      "class_id": "cetal",
+      "class_idx": 10,
+      "folder_name": "cetal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cetal\\photo_2026-12-13_03-16-22.jpg",
+      "class_id": "cetal",
+      "class_idx": 10,
+      "folder_name": "cetal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cetal\\photo_2026-12-13_03-16-15.jpg",
+      "class_id": "cetal",
+      "class_idx": 10,
+      "folder_name": "cetal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\chromitron\\4.jpeg",
+      "class_id": "chromitron",
+      "class_idx": 11,
+      "folder_name": "chromitron",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\chromitron\\2.jpeg",
+      "class_id": "chromitron",
+      "class_idx": 11,
+      "folder_name": "chromitron",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\chromitron\\1.jpeg",
+      "class_id": "chromitron",
+      "class_idx": 11,
+      "folder_name": "chromitron",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\chromitron\\5.jpeg",
+      "class_id": "chromitron",
+      "class_idx": 11,
+      "folder_name": "chromitron",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cinacalcet\\2.jpeg",
+      "class_id": "cinacalcet",
+      "class_idx": 12,
+      "folder_name": "cinacalcet",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cinacalcet\\4.jpeg",
+      "class_id": "cinacalcet",
+      "class_idx": 12,
+      "folder_name": "cinacalcet",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cinacalcet\\3.jpeg",
+      "class_id": "cinacalcet",
+      "class_idx": 12,
+      "folder_name": "cinacalcet",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\3.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\4.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\1.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\2.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\5.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\coloverin-d\\photo_2026-12-13_03-09-57.jpg",
+      "class_id": "coloverin_d",
+      "class_idx": 14,
+      "folder_name": "coloverin-d",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\coloverin-d\\photo_2026-12-13_03-09-53.jpg",
+      "class_id": "coloverin_d",
+      "class_idx": 14,
+      "folder_name": "coloverin-d",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\coloverin-d\\photo_2026-12-13_03-09-43.jpg",
+      "class_id": "coloverin_d",
+      "class_idx": 14,
+      "folder_name": "coloverin-d",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\coloverin-d\\photo_2026-12-13_03-09-51.jpg",
+      "class_id": "coloverin_d",
+      "class_idx": 14,
+      "folder_name": "coloverin-d",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-23.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-22.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-33.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-36.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-26.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-27.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\dantrelax\\2.jpeg",
+      "class_id": "dantrelax",
+      "class_idx": 16,
+      "folder_name": "dantrelax",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dantrelax\\1.jpeg",
+      "class_id": "dantrelax",
+      "class_idx": 16,
+      "folder_name": "dantrelax",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dantrelax\\3.jpeg",
+      "class_id": "dantrelax",
+      "class_idx": 16,
+      "folder_name": "dantrelax",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\delarex\\photo_2026-12-13_03-22-40.jpg",
+      "class_id": "delarex",
+      "class_idx": 17,
+      "folder_name": "delarex",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\delarex\\photo_2026-12-13_03-22-37.jpg",
+      "class_id": "delarex",
+      "class_idx": 17,
+      "folder_name": "delarex",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\delarex\\photo_2026-12-13_03-22-32.jpg",
+      "class_id": "delarex",
+      "class_idx": 17,
+      "folder_name": "delarex",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\dogmatil\\4.jpeg",
+      "class_id": "dogmatil",
+      "class_idx": 18,
+      "folder_name": "dogmatil",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dogmatil\\1.jpeg",
+      "class_id": "dogmatil",
+      "class_idx": 18,
+      "folder_name": "dogmatil",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dogmatil\\2.jpeg",
+      "class_id": "dogmatil",
+      "class_idx": 18,
+      "folder_name": "dogmatil",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dogmatil\\5.jpeg",
+      "class_id": "dogmatil",
+      "class_idx": 18,
+      "folder_name": "dogmatil",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dosin\\1.jpeg",
+      "class_id": "dosin",
+      "class_idx": 19,
+      "folder_name": "dosin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dosin\\2.jpeg",
+      "class_id": "dosin",
+      "class_idx": 19,
+      "folder_name": "dosin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dosin\\4.jpeg",
+      "class_id": "dosin",
+      "class_idx": 19,
+      "folder_name": "dosin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\5.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\4.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\1.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\3.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\6.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-48.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-28.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-51.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-45.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-42.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-55.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-13.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-45.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-10.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-11.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-15.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\forbudes\\photo_2026-12-13_03-27-02.jpg",
+      "class_id": "forbudes",
+      "class_idx": 23,
+      "folder_name": "forbudes",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\forbudes\\photo_2026-12-13_03-27-05.jpg",
+      "class_id": "forbudes",
+      "class_idx": 23,
+      "folder_name": "forbudes",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\forbudes\\photo_2026-12-13_03-27-09.jpg",
+      "class_id": "forbudes",
+      "class_idx": 23,
+      "folder_name": "forbudes",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\ganaton\\4.jpeg",
+      "class_id": "ganaton",
+      "class_idx": 24,
+      "folder_name": "ganaton",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\ganaton\\1.jpeg",
+      "class_id": "ganaton",
+      "class_idx": 24,
+      "folder_name": "ganaton",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\ganaton\\3.jpeg",
+      "class_id": "ganaton",
+      "class_idx": 24,
+      "folder_name": "ganaton",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\ganaton\\2.jpeg",
+      "class_id": "ganaton",
+      "class_idx": 24,
+      "folder_name": "ganaton",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\hostacortin\\2.jpeg",
+      "class_id": "hostacortin",
+      "class_idx": 25,
+      "folder_name": "hostacortin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\hostacortin\\4.jpeg",
+      "class_id": "hostacortin",
+      "class_idx": 25,
+      "folder_name": "hostacortin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\hostacortin\\3.jpeg",
+      "class_id": "hostacortin",
+      "class_idx": 25,
+      "folder_name": "hostacortin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-30.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-15.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-22.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-24.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-28.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\Lornoxicam\\3.jpeg",
+      "class_id": "lornoxicam",
+      "class_idx": 27,
+      "folder_name": "Lornoxicam",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\Lornoxicam\\1.jpeg",
+      "class_id": "lornoxicam",
+      "class_idx": 27,
+      "folder_name": "Lornoxicam",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\Lornoxicam\\4.jpeg",
+      "class_id": "lornoxicam",
+      "class_idx": 27,
+      "folder_name": "Lornoxicam",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\Lornoxicam\\5.jpeg",
+      "class_id": "lornoxicam",
+      "class_idx": 27,
+      "folder_name": "Lornoxicam",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\3.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\4.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\7.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\6.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\8.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\2.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\multi-relax\\photo_2026-12-13_03-34-48.jpg",
+      "class_id": "multi_relax",
+      "class_idx": 29,
+      "folder_name": "multi-relax",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\multi-relax\\photo_2026-12-13_03-34-45.jpg",
+      "class_id": "multi_relax",
+      "class_idx": 29,
+      "folder_name": "multi-relax",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\neurovit\\photo_2026-12-13_03-12-01.jpg",
+      "class_id": "neurovit",
+      "class_idx": 30,
+      "folder_name": "neurovit",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\neurovit\\photo_2026-12-13_03-12-03.jpg",
+      "class_id": "neurovit",
+      "class_idx": 30,
+      "folder_name": "neurovit",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\neurovit\\photo_2026-12-13_03-12-07.jpg",
+      "class_id": "neurovit",
+      "class_idx": 30,
+      "folder_name": "neurovit",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\neurovit\\photo_2026-12-13_03-12-10.jpg",
+      "class_id": "neurovit",
+      "class_idx": 30,
+      "folder_name": "neurovit",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\nitroderm tts 10\\4.jpeg",
+      "class_id": "nitroderm_tts_10",
+      "class_idx": 31,
+      "folder_name": "nitroderm tts 10",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\nitroderm tts 10\\3.jpeg",
+      "class_id": "nitroderm_tts_10",
+      "class_idx": 31,
+      "folder_name": "nitroderm tts 10",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\nitroderm tts 10\\1.jpeg",
+      "class_id": "nitroderm_tts_10",
+      "class_idx": 31,
+      "folder_name": "nitroderm tts 10",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\nitroderm tts 10\\5.jpeg",
+      "class_id": "nitroderm_tts_10",
+      "class_idx": 31,
+      "folder_name": "nitroderm tts 10",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\protofix\\photo_2026-12-13_03-00-04.jpg",
+      "class_id": "protofix",
+      "class_idx": 32,
+      "folder_name": "protofix",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\protofix\\photo_2026-12-13_03-02-32.jpg",
+      "class_id": "protofix",
+      "class_idx": 32,
+      "folder_name": "protofix",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\protofix\\photo_2026-12-13_03-02-29.jpg",
+      "class_id": "protofix",
+      "class_idx": 32,
+      "folder_name": "protofix",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\protofix\\photo_2026-12-13_03-02-34.jpg",
+      "class_id": "protofix",
+      "class_idx": 32,
+      "folder_name": "protofix",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rani-f\\photo_2026-12-13_03-38-17.jpg",
+      "class_id": "rani_f",
+      "class_idx": 33,
+      "folder_name": "rani-f",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rani-f\\photo_2026-12-13_03-38-14.jpg",
+      "class_id": "rani_f",
+      "class_idx": 33,
+      "folder_name": "rani-f",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rani-f\\photo_2026-12-13_03-38-11.jpg",
+      "class_id": "rani_f",
+      "class_idx": 33,
+      "folder_name": "rani-f",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\6.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\3.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\1.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\4.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\2.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rositor\\1.jpeg",
+      "class_id": "rositor",
+      "class_idx": 35,
+      "folder_name": "rositor",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rositor\\3.jpeg",
+      "class_id": "rositor",
+      "class_idx": 35,
+      "folder_name": "rositor",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rositor\\2.jpeg",
+      "class_id": "rositor",
+      "class_idx": 35,
+      "folder_name": "rositor",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\rowachol\\photo_2026-12-13_03-40-38.jpg",
+      "class_id": "rowachol",
+      "class_idx": 36,
+      "folder_name": "rowachol",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rowachol\\photo_2026-12-13_03-40-47.jpg",
+      "class_id": "rowachol",
+      "class_idx": 36,
+      "folder_name": "rowachol",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rowachol\\photo_2026-12-13_03-40-44.jpg",
+      "class_id": "rowachol",
+      "class_idx": 36,
+      "folder_name": "rowachol",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ryaltris\\photo_2026-12-13_03-20-57.jpg",
+      "class_id": "ryaltris",
+      "class_idx": 37,
+      "folder_name": "ryaltris",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ryaltris\\photo_2026-12-13_03-20-49.jpg",
+      "class_id": "ryaltris",
+      "class_idx": 37,
+      "folder_name": "ryaltris",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ryaltris\\photo_2026-12-13_03-20-54.jpg",
+      "class_id": "ryaltris",
+      "class_idx": 37,
+      "folder_name": "ryaltris",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ryaltris\\photo_2026-12-13_03-20-51.jpg",
+      "class_id": "ryaltris",
+      "class_idx": 37,
+      "folder_name": "ryaltris",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\tavacin\\1.jpeg",
+      "class_id": "tavacin",
+      "class_idx": 38,
+      "folder_name": "tavacin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\tavacin\\2.jpeg",
+      "class_id": "tavacin",
+      "class_idx": 38,
+      "folder_name": "tavacin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\tavacin\\3.jpeg",
+      "class_id": "tavacin",
+      "class_idx": 38,
+      "folder_name": "tavacin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\tavacin\\5.jpeg",
+      "class_id": "tavacin",
+      "class_idx": 38,
+      "folder_name": "tavacin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\thrombex\\3.jpeg",
+      "class_id": "thrombex",
+      "class_idx": 39,
+      "folder_name": "thrombex",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\thrombex\\2.jpeg",
+      "class_id": "thrombex",
+      "class_idx": 39,
+      "folder_name": "thrombex",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\thrombex\\1.jpeg",
+      "class_id": "thrombex",
+      "class_idx": 39,
+      "folder_name": "thrombex",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\ticanase\\photo_2026-12-13_03-30-23.jpg",
+      "class_id": "ticanase",
+      "class_idx": 40,
+      "folder_name": "ticanase",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ticanase\\photo_2026-12-13_03-30-17.jpg",
+      "class_id": "ticanase",
+      "class_idx": 40,
+      "folder_name": "ticanase",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ticanase\\photo_2026-12-13_03-30-20.jpg",
+      "class_id": "ticanase",
+      "class_idx": 40,
+      "folder_name": "ticanase",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\unsiatem\\2.jpeg",
+      "class_id": "unsiatem",
+      "class_idx": 41,
+      "folder_name": "unsiatem",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\unsiatem\\4.jpeg",
+      "class_id": "unsiatem",
+      "class_idx": 41,
+      "folder_name": "unsiatem",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\unsiatem\\1.jpeg",
+      "class_id": "unsiatem",
+      "class_idx": 41,
+      "folder_name": "unsiatem",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\unsiatem\\WhatsApp Image 2026-12-13 at 11.01.34 PM.jpeg",
+      "class_id": "unsiatem",
+      "class_idx": 41,
+      "folder_name": "unsiatem",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\visceralgine\\photo_2026-12-13_03-32-59.jpg",
+      "class_id": "visceralgine",
+      "class_idx": 42,
+      "folder_name": "visceralgine",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\visceralgine\\photo_2026-12-13_03-32-57.jpg",
+      "class_id": "visceralgine",
+      "class_idx": 42,
+      "folder_name": "visceralgine",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\visceralgine\\photo_2026-12-13_03-32-51.jpg",
+      "class_id": "visceralgine",
+      "class_idx": 42,
+      "folder_name": "visceralgine",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\zurcal\\photo_2026-12-13_03-19-03.jpg",
+      "class_id": "zurcal",
+      "class_idx": 43,
+      "folder_name": "zurcal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\zurcal\\photo_2026-12-13_03-19-15.jpg",
+      "class_id": "zurcal",
+      "class_idx": 43,
+      "folder_name": "zurcal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\zurcal\\photo_2026-12-13_03-19-17.jpg",
+      "class_id": "zurcal",
+      "class_idx": 43,
+      "folder_name": "zurcal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\zurcal\\photo_2026-12-13_03-19-07.jpg",
+      "class_id": "zurcal",
+      "class_idx": 43,
+      "folder_name": "zurcal",
+      "source_group": "valid_folder"
+    }
+  ],
+  "test_samples": [
+    {
+      "path": "d:\\medicine\\adwiflam\\photo_2026-12-13_03-31-55.jpg",
+      "class_id": "adwiflam",
+      "class_idx": 0,
+      "folder_name": "adwiflam",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\alphintern\\4.jpeg",
+      "class_id": "alphintern",
+      "class_idx": 1,
+      "folder_name": "alphintern",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\anallerge\\photo_2026-12-13_03-39-39.jpg",
+      "class_id": "anallerge",
+      "class_idx": 2,
+      "folder_name": "anallerge",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\ator\\2.jpeg",
+      "class_id": "ator",
+      "class_idx": 3,
+      "folder_name": "ator",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-alcofan\\photo_2026-12-13_03-36-52.jpg",
+      "class_id": "bi_alcofan",
+      "class_idx": 4,
+      "folder_name": "bi-alcofan",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\bi-profenid\\photo_2026-12-13_03-17-38.jpg",
+      "class_id": "bi_profenid",
+      "class_idx": 5,
+      "folder_name": "bi-profenid",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\bone care\\3.jpeg",
+      "class_id": "bone_care",
+      "class_idx": 6,
+      "folder_name": "bone care",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\brufen\\photo_2026-12-13_03-14-37.jpg",
+      "class_id": "brufen",
+      "class_idx": 7,
+      "folder_name": "brufen",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\cal-preg\\5.jpeg",
+      "class_id": "cal_preg",
+      "class_idx": 8,
+      "folder_name": "cal-preg",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\cardura\\photo_2026-12-13_02-57-57.jpg",
+      "class_id": "cardura",
+      "class_idx": 9,
+      "folder_name": "cardura",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\cetal\\photo_2026-12-13_03-16-18.jpg",
+      "class_id": "cetal",
+      "class_idx": 10,
+      "folder_name": "cetal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\chromitron\\3.jpeg",
+      "class_id": "chromitron",
+      "class_idx": 11,
+      "folder_name": "chromitron",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\cinacalcet\\1.jpeg",
+      "class_id": "cinacalcet",
+      "class_idx": 12,
+      "folder_name": "cinacalcet",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\coloverin A\\6.jpeg",
+      "class_id": "coloverin_a",
+      "class_idx": 13,
+      "folder_name": "coloverin A",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\coloverin-d\\photo_2026-12-13_03-09-46.jpg",
+      "class_id": "coloverin_d",
+      "class_idx": 14,
+      "folder_name": "coloverin-d",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\congestal\\photo_2026-12-13_03-06-30.jpg",
+      "class_id": "congestal",
+      "class_idx": 15,
+      "folder_name": "congestal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\dantrelax\\4.jpeg",
+      "class_id": "dantrelax",
+      "class_idx": 16,
+      "folder_name": "dantrelax",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\delarex\\photo_2026-12-13_03-22-35.jpg",
+      "class_id": "delarex",
+      "class_idx": 17,
+      "folder_name": "delarex",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\dogmatil\\3.jpeg",
+      "class_id": "dogmatil",
+      "class_idx": 18,
+      "folder_name": "dogmatil",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\dosin\\3.jpeg",
+      "class_id": "dosin",
+      "class_idx": 19,
+      "folder_name": "dosin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\examide\\2.jpeg",
+      "class_id": "examide",
+      "class_idx": 20,
+      "folder_name": "examide",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\farofiga\\photo_2026-12-13_02-46-39.jpg",
+      "class_id": "farofiga",
+      "class_idx": 21,
+      "folder_name": "farofiga",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\flamotal\\photo_2026-12-13_02-56-08.jpg",
+      "class_id": "flamotal",
+      "class_idx": 22,
+      "folder_name": "flamotal",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\forbudes\\photo_2026-12-13_03-26-38.jpg",
+      "class_id": "forbudes",
+      "class_idx": 23,
+      "folder_name": "forbudes",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\ganaton\\5.jpeg",
+      "class_id": "ganaton",
+      "class_idx": 24,
+      "folder_name": "ganaton",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\hostacortin\\1.jpeg",
+      "class_id": "hostacortin",
+      "class_idx": 25,
+      "folder_name": "hostacortin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\limitless magnesium\\photo_2026-12-13_02-52-21.jpg",
+      "class_id": "limitless_magnesium",
+      "class_idx": 26,
+      "folder_name": "limitless magnesium",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\Lornoxicam\\2.jpeg",
+      "class_id": "lornoxicam",
+      "class_idx": 27,
+      "folder_name": "Lornoxicam",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\5.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\marcal\\1.jpeg",
+      "class_id": "marcal",
+      "class_idx": 28,
+      "folder_name": "marcal",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\multi-relax\\photo_2026-12-13_03-34-42.jpg",
+      "class_id": "multi_relax",
+      "class_idx": 29,
+      "folder_name": "multi-relax",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\neurovit\\photo_2026-12-13_03-11-58.jpg",
+      "class_id": "neurovit",
+      "class_idx": 30,
+      "folder_name": "neurovit",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\nitroderm tts 10\\2.jpeg",
+      "class_id": "nitroderm_tts_10",
+      "class_idx": 31,
+      "folder_name": "nitroderm tts 10",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\protofix\\photo_2026-12-13_03-00-02.jpg",
+      "class_id": "protofix",
+      "class_idx": 32,
+      "folder_name": "protofix",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\rani-f\\photo_2026-12-13_03-38-24.jpg",
+      "class_id": "rani_f",
+      "class_idx": 33,
+      "folder_name": "rani-f",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\rhinopro\\5.jpeg",
+      "class_id": "rhinopro",
+      "class_idx": 34,
+      "folder_name": "rhinopro",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\rositor\\4.jpeg",
+      "class_id": "rositor",
+      "class_idx": 35,
+      "folder_name": "rositor",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\rowachol\\photo_2026-12-13_03-40-41.jpg",
+      "class_id": "rowachol",
+      "class_idx": 36,
+      "folder_name": "rowachol",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\ryaltris\\photo_2026-12-13_03-21-00.jpg",
+      "class_id": "ryaltris",
+      "class_idx": 37,
+      "folder_name": "ryaltris",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\tavacin\\4.jpeg",
+      "class_id": "tavacin",
+      "class_idx": 38,
+      "folder_name": "tavacin",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\expiard\\thrombex\\4.jpeg",
+      "class_id": "thrombex",
+      "class_idx": 39,
+      "folder_name": "thrombex",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\ticanase\\photo_2026-12-13_03-30-28.jpg",
+      "class_id": "ticanase",
+      "class_idx": 40,
+      "folder_name": "ticanase",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\expiard\\unsiatem\\3.jpeg",
+      "class_id": "unsiatem",
+      "class_idx": 41,
+      "folder_name": "unsiatem",
+      "source_group": "expired_folder"
+    },
+    {
+      "path": "d:\\medicine\\visceralgine\\photo_2026-12-13_03-32-53.jpg",
+      "class_id": "visceralgine",
+      "class_idx": 42,
+      "folder_name": "visceralgine",
+      "source_group": "valid_folder"
+    },
+    {
+      "path": "d:\\medicine\\zurcal\\photo_2026-12-13_03-19-22.jpg",
+      "class_id": "zurcal",
+      "class_idx": 43,
+      "folder_name": "zurcal",
+      "source_group": "valid_folder"
+    }
+  ]
+}

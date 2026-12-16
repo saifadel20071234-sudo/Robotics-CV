@@ -1,0 +1,26 @@
+{
+  "device": "cpu",
+  "gpu_name": "CPU",
+  "num_classes": 44,
+  "num_train_images": 171,
+  "num_test_images": 45,
+  "training_seconds": 938.0,
+  "test_holdout_20pct": {
+    "num_eval_samples": 45,
+    "single_image_top1_acc": 0.5111,
+    "single_image_top3_acc": 0.6222,
+    "macro_f1": 0.4182,
+    "weighted_f1": 0.4311,
+    "multi_view_box_acc": 0.5
+  },
+  "train_80pct_check": {
+    "num_eval_samples": 171,
+    "single_image_top1_acc": 0.9708,
+    "single_image_top3_acc": 0.9942,
+    "macro_f1": 0.9712,
+    "weighted_f1": 0.9717,
+    "multi_view_box_acc": 1.0
+  },
+  "onnx_model_path": "artifacts\\drug_classifier.onnx",
+  "onnx_size_mb": 15.49
+}

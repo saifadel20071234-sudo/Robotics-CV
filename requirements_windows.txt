@@ -1,0 +1,10 @@
+# Full runtime + dev/testing dependencies for Windows / Laptop
+numpy>=1.24.0
+opencv-python>=4.8.0
+onnxruntime>=1.18.0
+rapidocr-onnxruntime>=1.3.0
+rapidfuzz>=3.6.0
+pyserial>=3.5
+pytest>=8.0.0
+ruff>=0.6.0
+mypy>=1.10.0

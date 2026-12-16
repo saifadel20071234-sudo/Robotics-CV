@@ -1,0 +1,320 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    font-family: "IBM Plex Sans Arabic", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --bg-canvas: #f1f5f9;
+    --bg-sidebar: rgba(255, 255, 255, 0.86);
+    --bg-header: rgba(255, 255, 255, 0.82);
+    --bg-card: rgba(255, 255, 255, 0.88);
+    --bg-subtle: rgba(248, 250, 252, 0.92);
+    --border-card: rgba(255, 255, 255, 0.95);
+    --border-subtle: rgba(15, 23, 42, 0.08);
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --shadow-card:
+      0 14px 36px -18px rgba(15, 23, 42, 0.14),
+      0 2px 8px rgba(15, 23, 42, 0.04),
+      0 0 0 1px rgba(15, 23, 42, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.98);
+    color-scheme: light;
+  }
+
+  .dark {
+    --bg-canvas: #040914;
+    --bg-sidebar: rgba(9, 17, 32, 0.82);
+    --bg-header: rgba(7, 13, 25, 0.76);
+    --bg-card: rgba(15, 25, 45, 0.72);
+    --bg-subtle: rgba(9, 16, 30, 0.7);
+    --border-card: rgba(148, 163, 184, 0.16);
+    --border-subtle: rgba(148, 163, 184, 0.12);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --shadow-card:
+      0 18px 40px -18px rgba(0, 0, 0, 0.8),
+      inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  html:not(.dark) body {
+    background-image:
+      radial-gradient(circle at 12% 14%, rgba(37, 99, 235, 0.12) 0%, transparent 44%),
+      radial-gradient(circle at 86% 10%, rgba(14, 165, 233, 0.14) 0%, transparent 46%),
+      radial-gradient(circle at 75% 88%, rgba(249, 115, 22, 0.08) 0%, transparent 44%),
+      linear-gradient(135deg, #edf2f9 0%, #f8fafc 55%, #eef4fb 100%);
+    background-attachment: fixed;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(circle at 85% 8%, rgba(20, 184, 166, 0.14) 0%, transparent 42%),
+      radial-gradient(circle at 14% 90%, rgba(14, 165, 233, 0.1) 0%, transparent 45%),
+      linear-gradient(160deg, #040914 0%, #071222 100%);
+    background-attachment: fixed;
+  }
+
+  .num-tabular {
+    font-family: "Inter", "IBM Plex Sans Arabic", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "cv02" 1;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  .code-id {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(13, 148, 136, 0.28);
+    border-radius: 9999px;
+  }
+}
+
+/* Apple Liquid Frosted Glass Panels */
+.panel-surface {
+  background: var(--bg-card);
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.panel-surface-interactive:hover {
+  transform: translateY(-3px);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow:
+    0 22px 44px -18px rgba(37, 99, 235, 0.2),
+    0 0 0 1px rgba(37, 99, 235, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.98);
+}
+
+.dark .panel-surface-interactive:hover {
+  box-shadow:
+    0 22px 44px -18px rgba(20, 184, 166, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.panel-subtle {
+  background: var(--bg-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-chrome {
+  backdrop-filter: blur(24px) saturate(175%);
+  -webkit-backdrop-filter: blur(24px) saturate(175%);
+}
+
+/* 4/LOOP Royal Cobalt & Clinical Sapphire Hero Glass Card */
+.hero-bento {
+  background: linear-gradient(135deg, #060d1e 0%, #0e2246 54%, #1d4ed8 100%);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow:
+    0 24px 50px -18px rgba(29, 78, 216, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+.dark .hero-bento {
+  background: linear-gradient(135deg, rgba(6, 13, 30, 0.92) 0%, rgba(14, 34, 70, 0.84) 54%, rgba(29, 78, 216, 0.48) 100%);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+@keyframes radar-ring {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.animate-radar-ring {
+  animation: radar-ring 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 5.5s ease-in-out infinite;
+}
+
+@keyframes ecg-trace {
+  0% {
+    stroke-dashoffset: 220;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-ecg-trace {
+  stroke-dasharray: 220;
+  animation: ecg-trace 2.4s linear infinite;
+}
+
+@keyframes scan-beam {
+  0% {
+    top: 2%;
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: 94%;
+    opacity: 0.25;
+  }
+}
+
+.animate-scan-beam {
+  animation: scan-beam 1.5s ease-in-out infinite;
+}
+
+@keyframes belt-slide {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-belt-flow {
+  stroke-dasharray: 8 5;
+  animation: belt-slide 0.65s linear infinite;
+}
+
+@keyframes loop-draw {
+  0% {
+    stroke-dashoffset: 320;
+    opacity: 0.4;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-loop-draw {
+  stroke-dasharray: 320;
+  animation: loop-draw 1.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes splash-progress {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-splash-progress {
+  animation: splash-progress 1.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes card-pop {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-pop {
+  animation: card-pop 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-float-slow,
+  .animate-loop-draw,
+  .animate-splash-progress,
+  .animate-card-pop,
+  .animate-ecg-trace,
+  .animate-scan-beam,
+  .animate-belt-flow,
+  .animate-spin,
+  .animate-pulse {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Dedicated Label-Only Print Rules (never print sidebar, header, or web page chrome) */
+@media print {
+  @page {
+    size: auto;
+    margin: 6mm;
+  }
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-rx-label,
+  #printable-rx-label * {
+    visibility: visible !important;
+  }
+  #printable-rx-label {
+    position: fixed !important;
+    left: 50% !important;
+    top: 12mm !important;
+    transform: translateX(-50%) !important;
+    width: 320px !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+}

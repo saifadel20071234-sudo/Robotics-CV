@@ -1,0 +1,9 @@
+# Lightweight production runtime dependencies for Raspberry Pi 5 (64-bit Bookworm)
+# Note: Install system camera packages first:
+#   sudo apt install -y python3-picamera2 python3-libcamera python3-kms++ python3-opencv v4l-utils
+#   python3 -m venv --system-site-packages .venv
+numpy>=1.24.0
+onnxruntime>=1.18.0
+rapidocr-onnxruntime>=1.3.0
+rapidfuzz>=3.6.0
+pyserial>=3.5

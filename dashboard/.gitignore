@@ -1,0 +1,21 @@
+# Python & virtualenvs
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node dependencies (keep frontend/dist/ tracked so Dashboard runs out-of-the-box with ai-scanner-widget.js)
+node_modules/
+frontend/node_modules/
+
+# Local runtime secrets, DB & transient captures (real showcase bundle lives in frontend/public/showcase/)
+.env
+*.env.*
+data/.jwt_secret
+data/pharmasort.db*
+data/captures/
+test_*.db*
+*.log

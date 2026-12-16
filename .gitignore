@@ -1,0 +1,39 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+src/*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local environment files
+.env
+.env.*
+dashboard/data/.jwt_secret
+
+# Runtime captures, debug dumps & local DB WAL/SHM files
+captures/
+calib_out/
+calib_dump/
+review_dump/
+dashboard/data/review_dump/
+dashboard/data/captures/LIVE-AI-*.jpg
+*.db-shm
+*.db-wal
+
+# Dashboard local environments & build caches
+dashboard/backend/.venv/
+dashboard/frontend/node_modules/
+dashboard/frontend/tsconfig.tsbuildinfo
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
