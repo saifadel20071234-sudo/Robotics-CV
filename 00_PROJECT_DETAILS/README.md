@@ -1,14 +1,14 @@
-<div align="center">
+﻿<div align="center">
 
 # 📋 PharmaSort v3.0 — Complete Project Details & Engineering Dossier
 
-[![University](https://img.shields.io/badge/Kafrelsheikh%20National%20University-Faculty%20of%20AI-0F766E?style=for-the-badge)](team/README.md)
-[![Year](https://img.shields.io/badge/Academic%20Year-2026-0F172A?style=for-the-badge)](research/PharmaSort_v3_Arabic_Research.pdf)
-[![Budget](https://img.shields.io/badge/Total%20Budget-25%2C774.62%20EGP-F59E0B?style=for-the-badge)](budget/README.md)
-[![Tests](https://img.shields.io/badge/Pytest-52%2F52%20Passing-22C55E?style=for-the-badge)](tests/)
-[![RPi5](https://img.shields.io/badge/Raspberry%20Pi%205-Auto--Start%20Verified-A22846?style=for-the-badge)](pharmasort_pi_controller.py)
+[![University](https://img.shields.io/badge/Kafrelsheikh%20National%20University-Faculty%20of%20AI-0F766E?style=for-the-badge)](../team/README.md)
+[![Year](https://img.shields.io/badge/Academic%20Year-2026-0F172A?style=for-the-badge)](../research/PharmaSort_v3_Arabic_Research.pdf)
+[![Budget](https://img.shields.io/badge/Total%20Budget-25%2C774.62%20EGP-F59E0B?style=for-the-badge)](../budget/README.md)
+[![Tests](https://img.shields.io/badge/Pytest-52%2F52%20Passing-22C55E?style=for-the-badge)](../tests/)
+[![RPi5](https://img.shields.io/badge/Raspberry%20Pi%205-Auto--Start%20Verified-A22846?style=for-the-badge)](../pharmasort_pi_controller.py)
 
-<img src="assets/pharmasort_v3_3d_studio.jpg" alt="PharmaSort v3.0 Studio Render" width="85%" />
+<img src="../assets/pharmasort_v3_3d_studio.jpg" alt="PharmaSort v3.0 Studio Render" width="85%" />
 
 </div>
 
@@ -26,7 +26,7 @@
 | **Project Supervisor** | **Eng. Abdelraouf** — Teaching Assistant & Executive Supervisor |
 | **Team Name** | **4-LOOP Team** (21 Students: 1 Project Head + 1 Deputy + 4 Sub-Team Leaders + 15 Members) |
 
-> 👥 **Full Team Photo Directory:** See [team/README.md](team/README.md) or open [team/index.html](team/index.html).
+> 👥 **Full Team Photo Directory:** See [team/README.md](../team/README.md) or open [team/index.html](../team/index.html).
 
 ### Team Roster
 - **Leadership:** **Saif El-Islam Adel** *(Project Head & Overall Team Leader)* · **Ziad Asaad** *(Deputy Project Head)*
@@ -84,7 +84,7 @@ flowchart LR
 | **3× Servos (`MG995`)** | `AUX-4` Signal | `S1=D16` · `S2=D17` · `S3=D23` | `90°` center, `135°` push, `45°/135°` gate |
 | **3× Ultrasonics (`HC-SR04`)** | Endstop Headers | `X(D3,D2)` · `Y(D14,D15)` · `Z(D18,D19)` | `< 14 cm` trigger, 2-hit debounce |
 
-- **Firmware:** [`firmware/pharmasort_mega_ramps14/pharmasort_mega_ramps14.ino`](firmware/pharmasort_mega_ramps14/pharmasort_mega_ramps14.ino)
+- **Firmware:** [`firmware/pharmasort_mega_ramps14/pharmasort_mega_ramps14.ino`](../firmware/pharmasort_mega_ramps14/pharmasort_mega_ramps14.ino)
 - **Live Calibration Commands:** `PING`, `STATUS`, `S1:<deg>`, `S2:<deg>`, `S3:<deg>`, `STOP`, `RESUME`.
 
 ---
@@ -103,12 +103,12 @@ flowchart LR
 
 | Deliverable | Folder / File | Description |
 | :--- | :--- | :--- |
-| **Arabic Academic Research** | [`research/PharmaSort_v3_Arabic_Research.pdf`](research/PharmaSort_v3_Arabic_Research.pdf) · [`.docx`](research/PharmaSort_v3_Arabic_Research.docx) | Full academic research paper (University, Supervision, Team, Mechanism, Pinout, Results) |
-| **Team Showcase (23 Photos)** | [`team/README.md`](team/README.md) · [`team/index.html`](team/index.html) | Supervision, Leadership & all 15 Members with portrait gallery |
-| **Offline 3D Simulator** | [`simulation_3d/index.html`](simulation_3d/index.html) | Interactive Three.js simulator mirrored from `4loop-ser` (works offline) |
-| **3D-Printable CAD (`.STL`)** | [`cad_3d_print/README.md`](cad_3d_print/README.md) | 6 watertight binary `.STL` parts ready for Cura/PrusaSlicer (`Supports: None`) |
-| **Budget & BOM** | [`budget/README.md`](budget/README.md) · [`.xlsx`](budget/PharmaSort_v3_Budget_BOM.xlsx) · [`.pdf`](budget/PharmaSort_v3_Budget_BOM.pdf) | Itemized BOM (**25,774.62 EGP** total) |
-| **Technical Summary (AR)** | [`docs/PHARMASORT_PROJECT_SUMMARY.md`](docs/PHARMASORT_PROJECT_SUMMARY.md) | Full Arabic technical & defense cheat sheet |
+| **Arabic Academic Research** | [`research/PharmaSort_v3_Arabic_Research.pdf`](../research/PharmaSort_v3_Arabic_Research.pdf) · [`.docx`](../research/PharmaSort_v3_Arabic_Research.docx) | Full academic research paper (University, Supervision, Team, Mechanism, Pinout, Results) |
+| **Team Showcase (23 Photos)** | [`team/README.md`](../team/README.md) · [`team/index.html`](../team/index.html) | Supervision, Leadership & all 15 Members with portrait gallery |
+| **Offline 3D Simulator** | [`simulation_3d/index.html`](../simulation_3d/index.html) | Interactive Three.js simulator mirrored from `4loop-ser` (works offline) |
+| **3D-Printable CAD (`.STL`)** | [`cad_3d_print/README.md`](../cad_3d_print/README.md) | 6 watertight binary `.STL` parts ready for Cura/PrusaSlicer (`Supports: None`) |
+| **Budget & BOM** | [`budget/README.md`](../budget/README.md) · [`.xlsx`](../budget/PharmaSort_v3_Budget_BOM.xlsx) · [`.pdf`](../budget/PharmaSort_v3_Budget_BOM.pdf) | Itemized BOM (**25,774.62 EGP** total) |
+| **Technical Summary (AR)** | [`docs/PHARMASORT_PROJECT_SUMMARY.md`](../docs/PHARMASORT_PROJECT_SUMMARY.md) | Full Arabic technical & defense cheat sheet |
 
 ---
 
@@ -131,3 +131,4 @@ flowchart LR
 - **`ruff check`:** `0` lint errors across `src/`, `tests/`, `pharmasort_pi_controller.py`, and `dashboard/backend/app/`.
 - **Raspberry Pi 5 On-Device Inference:** Verified `PharmaSortInspector` (`ONNX + RapidOCR`) reading `Brufen` (`EXP 2029-07-31`, `82.5%` confidence → `ROUTE_VALID_BIN`).
 - **Live Wi-Fi Telemetry:** Verified `POST /api/v1/edge/inspections` from Raspberry Pi 5 (`10.148.110.68`) → Laptop Dashboard (`10.148.110.31:8005`) returning **`HTTP 201 Created`**.
+
