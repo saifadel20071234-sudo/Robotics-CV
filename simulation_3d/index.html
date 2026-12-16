@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHARMASORT v3.0 — الدليل الهندسي التفاعلي لنظام السيور والدفع والفرز</title>
+    <meta
+      name="description"
+      content="الموقع الهندسي الشامل لمشروع PHARMASORT v3.0: محاكي 3D تفاعلي للسيرين والصينية والشدّاد، المخططات بالأبعاد، صور المكونات الحقيقية، الأسعار في مصر، وخطوات التركيب من الألف للياء."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="#top">
+          <div class="brand-mark" aria-hidden="true">PS3</div>
+          <div class="brand-text">
+            <strong>PHARMASORT v3.0</strong>
+            <span>نظام السيور والدفع والفرز — تيم السيور</span>
+          </div>
+        </a>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          ☰ القائمة
+        </button>
+
+        <nav aria-label="التنقل الرئيسي">
+          <ul id="nav-links" class="nav-links">
+            <li><a href="#teams">التيمات والمهام</a></li>
+            <li><a href="#simulator-3d">المجسم 3D</a></li>
+            <li><a href="#part-inspector-3d">تفكيك القطع</a></li>
+            <li><a href="#blueprints">المخططات</a></li>
+            <li><a href="#electronics">الكهرباء</a></li>
+            <li><a href="#components">المكونات</a></li>
+            <li><a href="#cad-export">طباعة 3D &amp; DXF</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero -->
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="badge-row">
+              <span class="badge badge-blue">100% Standalone — بدون لابتوب خارجي</span>
+              <span class="badge badge-green">قيادة: سيف عادل (Team Leader)</span>
+              <span class="badge badge-amber">نظام السلم الناعم (15 ← 14.8 ← 14.6 سم)</span>
+            </div>
+
+            <h1>الدليل الهندسي الشامل لمشروع PharmaSort v3.0</h1>
+            <p class="hero-lead">
+              محطة فحص وفرز الأدوية الذكية المستقلة بالكامل: تعمل بـ Raspberry Pi 5 (8GB) وArduino
+              Mega 2560 وكاميرتين (Logitech C920 + Pi Camera Module 3) لقراءة تواريخ الصلاحية
+              المطبوعة والمحفورة بدون باركود، مع توزيع مهام وأدوات التيمات الأربعة ومحاكي 3D كامل.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#simulator-3d">استعراض مجسم الـ 3D التفاعلي</a>
+              <a class="btn btn-outline-dark" href="#components">تصفح المكونات بالصور والأسعار</a>
+            </div>
+
+            <div class="scope-box">
+              <div class="scope-card">
+                <h3>✓ التيمات الميكانيكية والرؤية (كريم • رضا • زياد)</h3>
+                <p>
+                  تيم 1 (كريم): حركة السيور + YOLOv8n/PaddleOCR | تيم 2 (رضا): حساس IR والزق والفرز
+                  والكاميرتين | تيم 3 (زياد): الصينية 360° + الداشبورد.
+                </p>
+              </div>
+              <div class="scope-card outside">
+                <h3>⚡ القاعدة السفلية والكهرباء والكنترول (تيم 4: أمير)</h3>
+                <p>
+                  القاعدة المغلقة (140×55×10 سم) + 12V 20A SMPS + Raspberry Pi 5 (8GB) + Arduino
+                  Mega 2560 + Buck 5V/5A + L298N + E-STOP + الإضاءة.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">مقاس القاعدة المغلقة والسيور</span>
+              <span class="kpi-value tabular-nums">140 × 55 × 10 سم</span>
+              <span class="kpi-sub">السير 1 (50×25 سم) | الصينية (Ø 20) | السير 2 (60×25 سم)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">ارتفاع السير فوق القاعدة (والإجمالي)</span>
+              <span class="kpi-value tabular-nums">15.0 ← 14.8 ← 14.6 سم</span>
+              <span class="kpi-sub">من الترابيزة: 25.0 ← 24.8 ← 24.6 سم (فرق 2 مم)</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">عرض الحزام والأنابيب والعمود</span>
+              <span class="kpi-value tabular-nums">حزام 23 سم • PVC 23.2 سم</span>
+              <span class="kpi-sub">سيخ صلب 8 مم بطول 29 سم + بلي 608ZZ</span>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">دائرة الكهرباء والقدرة</span>
+              <span class="kpi-value tabular-nums">12V PSU + Buck 5V/5A</span>
+              <span class="kpi-sub">درايفر L298N + Arduino + Common GND</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 0: Master Architecture, 4 Teams Tasks & Tools, Safety Rules -->
+      <section id="teams" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">تحت قيادة: سيف عادل (Team Leader)</span>
+              <h2 class="section-title">العتاد الأساسي، توزيع التاسكات الكبيرة على التيمات الـ 4، وأدوات كل تيم</h2>
+              <p class="section-desc">
+                محطة مستقلة بالكامل (100% Standalone) دون الحاجة لأي لابتوب خارجي، تعتمد على قراءة
+                التواريخ المطبوعة بالحبر والختم البارز مباشرة باستخدام YOLOv8n + PaddleOCR.
+              </p>
+            </div>
+          </div>
+
+          <div id="pillars-grid" class="pillars-grid"></div>
+
+          <div class="tabs-bar" role="group" aria-label="تصفية التيمات">
+            <button type="button" class="tab-btn active" data-team-filter="all">
+              كل التيمات الأربعة
+            </button>
+            <button type="button" class="tab-btn" data-team-filter="team1">تيم 1: كريم</button>
+            <button type="button" class="tab-btn" data-team-filter="team2">تيم 2: رضا</button>
+            <button type="button" class="tab-btn" data-team-filter="team3">تيم 3: زياد</button>
+            <button type="button" class="tab-btn" data-team-filter="team4">تيم 4: أمير</button>
+          </div>
+
+          <div id="teams-grid" class="teams-grid"></div>
+
+          <div id="safety-grid" class="safety-grid"></div>
+        </div>
+      </section>
+
+      <!-- Section 1: 3D Interactive Simulator -->
+      <section id="simulator-3d" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">معاينة حية بمقياس 1:1 سم</span>
+              <h2 class="section-title">المجسم التفاعلي ثلاثي الأبعاد (3D) + التفكيك والشدّاد</h2>
+              <p class="section-desc">
+                لف المجسم بالماوس أو اللمس، شغّل دورة الفرز الكاملة بدون حساسات، اختبر خامة الأكريليك
+                الأسود المط مقابل الـ MDF، افحص حركة مسمار الشدّ M5 داخل المجرى البيضاوي 15 مم،
+                أو فكك الأجزاء كـ Exploded View.
+              </p>
+            </div>
+          </div>
+
+          <div class="sim-wrapper">
+            <div class="sim-topbar">
+              <div class="sim-status-pill" aria-live="polite">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="sim-status-text">جارٍ تشغيل دورة الفرز...</span>
+              </div>
+
+              <div class="sim-camera-presets" role="group" aria-label="زوايا الكاميرا">
+                <button type="button" class="chip-btn active" data-cam-preset="iso">منظور 3D</button>
+                <button type="button" class="chip-btn" data-cam-preset="top">مسقط أفقي</button>
+                <button type="button" class="chip-btn" data-cam-preset="side">
+                  السلم الناعم (2 مم)
+                </button>
+                <button type="button" class="chip-btn" data-cam-preset="detailA">
+                  شفة الانزلاق
+                </button>
+                <button type="button" class="chip-btn" data-cam-preset="detailB">
+                  الموتور والشدّاد
+                </button>
+                <button type="button" class="chip-btn" data-cam-preset="electronics">
+                  ⚡ الكهرباء والأسلاك
+                </button>
+              </div>
+            </div>
+
+            <div class="sim-layout">
+              <div class="sim-canvas-wrap">
+                <div
+                  id="three-container"
+                  role="application"
+                  aria-label="محاكي ثلاثي الأبعاد لنظام السيور PHARMASORT v3.0"
+                ></div>
+                <div class="sim-hud-bottom">
+                  <span class="sim-hud-badge">اسحب للتدوير • عجلة الماوس للتقريب • كليك يمين للتحريك</span>
+                  <span class="sim-hud-badge tabular-nums">القاعدة: 140×55×10 سم | السير 1: 50×25 (15 سم) ← الصينية (14.8) ← السير 2: 60×25 (14.6)</span>
+                </div>
+              </div>
+
+              <aside class="sim-controls-panel" aria-label="أدوات التحكم في المجسم">
+                <div class="control-group">
+                  <h3>التحكم في دورة العمل (5 مراحل)</h3>
+                  <div class="control-row">
+                    <button id="btn-sim-play" type="button" class="chip-btn active">
+                      ⏸ إيقاف مؤقت
+                    </button>
+                    <button id="btn-sim-step" type="button" class="chip-btn">⏭ خطوة للأمام</button>
+                    <button id="btn-sim-autorotate" type="button" class="chip-btn">
+                      ⟳ تدوير تلقائي
+                    </button>
+                    <button id="btn-sim-labels" type="button" class="chip-btn active">
+                      🏷 الأبعاد 3D
+                    </button>
+                    <button id="btn-sim-xray" type="button" class="chip-btn">
+                      ⚡ إظهار الكهرباء بالقاعدة
+                    </button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <h3>نوع العلبة التالية (اختبار الفرز)</h3>
+                  <div class="control-row">
+                    <button type="button" class="chip-btn active" data-sim-outcome="alternate">
+                      تبديل تلقائي
+                    </button>
+                    <button type="button" class="chip-btn" data-sim-outcome="valid">
+                      سليم (أخضر)
+                    </button>
+                    <button type="button" class="chip-btn" data-sim-outcome="expired">
+                      منتهي (أحمر)
+                    </button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <h3>خامة الهيكل (5 مم)</h3>
+                  <div class="control-row">
+                    <button type="button" class="chip-btn active" data-sim-mat="acrylic">
+                      أكريليك أسود مط
+                    </button>
+                    <button type="button" class="chip-btn" data-sim-mat="mdf">
+                      خشب MDF مط (أوفر)
+                    </button>
+                  </div>
+                </div>
+
+                <div class="control-group">
+                  <div class="range-label">
+                    <label for="slider-explode">تفكيك الأجزاء (Exploded View)</label>
+                    <span id="val-explode" class="tabular-nums">0%</span>
+                  </div>
+                  <input id="slider-explode" type="range" min="0" max="100" value="0" />
+
+                  <div class="range-label" style="margin-top: 12px">
+                    <label for="slider-tension">شدّاد الحزام (مسمار M5 في مجرى 15 مم)</label>
+                    <span id="val-tension" class="tabular-nums">8.3 مم / 15 مم</span>
+                  </div>
+                  <input id="slider-tension" type="range" min="0" max="100" value="55" />
+                </div>
+
+                <div class="control-group">
+                  <h3>فحص المكونات</h3>
+                  <div class="sim-legend-list">
+                    <button type="button" class="legend-btn active" data-part-key="all">
+                      <span class="legend-swatch" style="background: #38bdf8"></span>النظام الكامل
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="conv1">
+                      <span class="legend-swatch" style="background: #64748b"></span>السير 1 (50×25)
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="conv2">
+                      <span class="legend-swatch" style="background: #10b981"></span>السير 2 (60×25)
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="rollers">
+                      <span class="legend-swatch" style="background: #94a3b8"></span>بكرات 23.2 سم
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="motors">
+                      <span class="legend-swatch" style="background: #2563eb"></span>المواتير والكابلنج
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="servos">
+                      <span class="legend-swatch" style="background: #ef4444"></span>السيرفوهات الـ 3
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="lips">
+                      <span class="legend-swatch" style="background: #bae6fd"></span>الشفاه والزحاليق
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="tensioner">
+                      <span class="legend-swatch" style="background: #f59e0b"></span>مجرى الشد M5
+                    </button>
+                    <button type="button" class="legend-btn" data-part-key="electronics">
+                      <span class="legend-swatch" style="background: #fb923c"></span>الكهرباء والأسلاك
+                    </button>
+                  </div>
+                  <p id="sim-part-desc" class="inspector-note" style="margin-top: 10px">
+                    انقر على أي جزء في القائمة أو اسحب المجسم لتدويره 360° وفحص نظام السلم الناعم
+                    (25.0 ← 24.8 ← 24.6 سم).
+                  </p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 1B: Second 3D Studio — Sub-Assembly Part Inspector & Installation -->
+      <section id="part-inspector-3d" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">مستكشف 3D تفاعلي لكل قطعة</span>
+              <h2 class="section-title">تفكيك وتركيب كل قطعة بالتفصيل (ممّا تتكون؟ وكيف تتركب؟)</h2>
+              <p class="section-desc">
+                اختر أي وحدة ميكانيكية لتشاهد شكلها الحقيقي في الـ 3D، اسحب شريط التفكيك أو شغّل
+                أنيميشن التجميع، واضغط على أي جزء داخلي في القائمة لتحديد موقعه وقراءة خطوات تركيبه.
+              </p>
+            </div>
+          </div>
+
+          <div class="tabs-bar" role="tablist" aria-label="اختر الوحدة الميكانيكية">
+            <button type="button" class="tab-btn active" data-inspect-part="servo">
+              1. السيرفو MG996R + الفتحة 40×20 مم
+            </button>
+            <button type="button" class="tab-btn" data-inspect-part="roller">
+              2. البكرة + الفلانشات + العمود + البلي
+            </button>
+            <button type="button" class="tab-btn" data-inspect-part="motor">
+              3. الموتور + L-Bracket + الكابلنج
+            </button>
+            <button type="button" class="tab-btn" data-inspect-part="conveyor">
+              4. هيكل السير + الدعم + الحزام
+            </button>
+            <button type="button" class="tab-btn" data-inspect-part="transition">
+              5. سيرفو الفرز الأوسط + قاعدتا الفرز
+            </button>
+            <button type="button" class="tab-btn" data-inspect-part="electronics">
+              6. دائرة الكهرباء (PSU + Buck + L298N + Arduino)
+            </button>
+          </div>
+
+          <div class="inspector-grid">
+            <div class="inspector-canvas-card">
+              <div
+                id="part-inspector-canvas"
+                role="application"
+                aria-label="عارض تفكيك وتركيب القطعة ثلاثي الأبعاد"
+              ></div>
+              <div class="inspector-bar">
+                <div style="flex: 1; min-width: 180px">
+                  <div class="range-label" style="margin-bottom: 4px">
+                    <label for="part-explode-slider">تفكيك مكونات القطعة</label>
+                    <span id="part-explode-val" class="tabular-nums">25%</span>
+                  </div>
+                  <input id="part-explode-slider" type="range" min="0" max="100" value="25" />
+                </div>
+                <button id="btn-part-assemble" type="button" class="btn btn-primary">
+                  ▶ عرض التجميع بالترتيب
+                </button>
+              </div>
+            </div>
+
+            <div class="inspector-details-card">
+              <div>
+                <h3 id="inspector-part-title" style="margin: 0 0 6px; font-size: 1.12rem">
+                  وحدة السيرفو (MG996R) + حامل الـ 40×20 مم + هورن 25T
+                </h3>
+                <p id="inspector-part-summary" style="margin: 0; font-size: 0.9rem; color: var(--text-secondary)"></p>
+              </div>
+
+              <div>
+                <strong style="display: block; margin-bottom: 8px; font-size: 0.92rem">
+                  ممّا تتكون القطعة؟ (اضغط على أي جزء لإضاءته في الـ 3D):
+                </strong>
+                <div id="inspector-subparts" class="subparts-list"></div>
+              </div>
+
+              <div>
+                <strong style="display: block; margin-bottom: 8px; font-size: 0.92rem">
+                  طريقة التركيب خطوة بخطوة:
+                </strong>
+                <ol id="inspector-install-steps" class="install-ordered"></ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Engineering Blueprints & Specifications -->
+      <section id="blueprints" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">المساقط الأربعة المعدّلة</span>
+              <h2 class="section-title">المخطط الهندسي والأبعاد النهائية للسيرين</h2>
+              <p class="section-desc">
+                الأبعاد المعتمدة لتقطيع الليزر (بالمليمتر) وتنسيق الارتفاعات مع تيم 3 وتيم 4.
+              </p>
+            </div>
+          </div>
+
+          <div class="tabs-bar" role="tablist" aria-label="المساقط الهندسية">
+            <button
+              type="button"
+              class="tab-btn active"
+              role="tab"
+              aria-selected="true"
+              data-bp-tab="top"
+            >
+              1. المسقط الأفقي الكامل (140×55 سم)
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-bp-tab="side"
+            >
+              2. المسقط الجانبي — السلم الناعم (2 مم)
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-bp-tab="detailA"
+            >
+              3. التفصيلة A — شفة الانزلاق (28 مم)
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-bp-tab="detailB"
+            >
+              4. التفصيلة B — اللوح المصمت ومجرى الشد
+            </button>
+            <button
+              type="button"
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-bp-tab="baseFloorplan"
+            >
+              5. تخطيط تثبيت الكهرباء والتهوية (140×55 سم)
+            </button>
+          </div>
+
+          <div class="blueprint-frame">
+            <div id="blueprint-stage" class="blueprint-svg-wrap"></div>
+            <p id="blueprint-caption" class="blueprint-caption"></p>
+          </div>
+
+          <div class="specs-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>العنصر الهندسي</th>
+                  <th>السير الأول (الإدخال — Conv 1)</th>
+                  <th>السير الثاني (الإخراج — Conv 2)</th>
+                </tr>
+              </thead>
+              <tbody class="tabular-nums">
+                <tr>
+                  <td><strong>أبعاد الهيكل والحزام</strong></td>
+                  <td>طول الهيكل 50 سم × عرض 25 سم | عرض الحزام 23 سم</td>
+                  <td>طول الهيكل 60 سم × عرض 25 سم | عرض الحزام 23 سم</td>
+                </tr>
+                <tr>
+                  <td><strong>الارتفاع فوق القاعدة (والإجمالي)</strong></td>
+                  <td>15.0 سم فوق القاعدة (25.0 سم من الترابيزة)</td>
+                  <td>14.6 سم فوق القاعدة (24.6 سم من الترابيزة)</td>
+                </tr>
+                <tr>
+                  <td><strong>مقاس البكرة والعمود</strong></td>
+                  <td>PVC 1.25 بوصة طول 23.2 سم | عمود 8 مم طول 29 سم</td>
+                  <td>PVC 1.25 بوصة طول 23.2 سم | عمود 8 مم طول 29 سم</td>
+                </tr>
+                <tr>
+                  <td><strong>الحواف الجانبية (Guide Rails)</strong></td>
+                  <td>ارتفاع 1.5 سم فوق سطح الحزام (اللوح الكلي 16.5 سم)</td>
+                  <td>ارتفاع 1.5 سم فوق سطح الحزام (اللوح الكلي 16.1 سم)</td>
+                </tr>
+                <tr>
+                  <td><strong>السرعة والموتور</strong></td>
+                  <td>12V DC Geared (60–100 RPM) ← سرعة 10–15 سم/ث</td>
+                  <td>12V DC Geared (60–100 RPM) ← سرعة 10–15 سم/ث</td>
+                </tr>
+                <tr>
+                  <td><strong>محيط الحزام التقريبي</strong></td>
+                  <td>حوالي 102–105 سم (يُضبط نهائياً بمسمار الشد M5)</td>
+                  <td>حوالي 122–125 سم (يُضبط نهائياً بمسمار الشد M5)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="why-grid">
+            <article class="info-card">
+              <h3>لماذا السير الثاني أطول (60 سم مقابل 50 سم)؟</h3>
+              <p>
+                الـ 10 سم الإضافية تمنح كود الذكاء الاصطناعي وقتاً ومسافة أمان كافية لإصدار قرار الفرز
+                وتحريك سيرفو بوابة الفرز (يمين أو شمال) قبل وصول العلبة لنهاية السير، كما تسمح
+                للعلبة بالاستقرار والاعتدال بين الحواف الجانبية بعد دفعة سيرفو 2.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>لماذا السير الثاني أوطى (14.6 سم مقابل 15.0 سم)؟</h3>
+              <p>
+                يُعرف هذا بنظام السلم الناعم (فرق 2 مم في كل خطوة): السير 1 (15.0 سم فوق القاعدة =
+                25.0 سم) ← المنصة الدوارة (14.8 سم = 24.8 سم) ← السير 2 (14.6 سم = 24.6 سم). الفكرة
+                أن العلبة تكون دائماً في اتجاه النزول فلا تصطدم حافتها الكرتونية بأي سطح مرتفع.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2B: Complete Electrical System & Wiring Diagram -->
+      <section id="electronics" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">توصيلات الكهرباء داخل القاعدة المغلقة (140×55×10 سم)</span>
+              <h2 class="section-title">الدائرة الكهربائية الكاملة: الباور، الـ Buck Converter، الدرايفر، والأردوينو</h2>
+              <p class="section-desc">
+                مخطط التوصيل الآمن لعزل تيار السيرفوهات الـ 3 (MG996R) عن الأردوينو، وتشغيل موتوري
+                الـ 12V وإضاءة الكاميرات 5000K عبر مصدر رئيسي واحد مع توحيد الأرضي (Common GND).
+              </p>
+            </div>
+          </div>
+
+          <div class="blueprint-frame" style="margin-bottom: 24px">
+            <div class="blueprint-svg-wrap">
+              <svg viewBox="0 0 920 330" direction="ltr" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="مخطط التوصيل الكهربائي لنظام PHARMASORT">
+                <rect width="920" height="330" fill="#09101d"/>
+                <!-- 220V AC -> 12V 20A SMPS + E-STOP -->
+                <rect x="24" y="95" width="152" height="115" rx="8" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+                <text x="100" y="130" fill="#f8fafc" font-size="13" font-weight="bold" text-anchor="middle">12V 20A SMPS</text>
+                <text x="100" y="152" fill="#38bdf8" font-size="11" text-anchor="middle">12V DC / 20A (240W)</text>
+                <text x="100" y="174" fill="#fca5a5" font-size="10.5" font-weight="bold" text-anchor="middle">via E-STOP Emergency</text>
+                <text x="100" y="194" fill="#94a3b8" font-size="9.5" text-anchor="middle">+ Cooling Fans</text>
+
+                <!-- 12V Red Bus lines -->
+                <path d="M 176 125 L 245 125 L 245 72 L 295 72" fill="none" stroke="#ef4444" stroke-width="3.5"/>
+                <path d="M 176 125 L 245 125 L 245 186 L 295 186" fill="none" stroke="#ef4444" stroke-width="3.5"/>
+                <text x="230" y="114" fill="#fca5a5" font-size="10.5" font-weight="bold">+12V</text>
+
+                <!-- Common GND Black Bus -->
+                <path d="M 176 175 L 225 175 L 225 292 L 860 292" fill="none" stroke="#64748b" stroke-width="3.5"/>
+                <text x="530" y="312" fill="#cbd5e1" font-size="11" font-weight="bold" text-anchor="middle">COMMON GND BUSBAR (الأرضي المشترك: SMPS + Buck + L298N + Mega 2560 + Pi 5)</text>
+
+                <!-- Buck Converter 5V/5A -->
+                <rect x="295" y="30" width="195" height="90" rx="8" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+                <text x="392" y="62" fill="#fff" font-size="12.5" font-weight="bold" text-anchor="middle">Buck Converter 5A</text>
+                <text x="392" y="82" fill="#fdba74" font-size="11" text-anchor="middle">5.5V – 6.0V (5A) Servos</text>
+                <text x="392" y="102" fill="#93c5fd" font-size="10" text-anchor="middle">XL4015 Step-Down</text>
+                <line x1="392" y1="120" x2="392" y2="292" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>
+
+                <!-- L298N Motor Driver -->
+                <rect x="295" y="146" width="195" height="98" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="2"/>
+                <text x="392" y="178" fill="#fff" font-size="12.5" font-weight="bold" text-anchor="middle">L298N Motor Driver</text>
+                <text x="392" y="199" fill="#fca5a5" font-size="11" text-anchor="middle">Conv 1 &amp; 2 (Forward/Back)</text>
+                <text x="392" y="220" fill="#cbd5e1" font-size="10" text-anchor="middle">+ Turntable Motor + LED</text>
+                <line x1="365" y1="244" x2="365" y2="292" stroke="#64748b" stroke-width="2"/>
+
+                <!-- Orange 5.5V Line -> 3x MG996R Servos -->
+                <path d="M 490 72 L 585 72" fill="none" stroke="#f97316" stroke-width="3.5"/>
+                <text x="538" y="62" fill="#fdba74" font-size="10.5" font-weight="bold" text-anchor="middle">5.5V / 5A</text>
+                <rect x="585" y="28" width="300" height="88" rx="8" fill="#1e293b" stroke="#f97316" stroke-width="2"/>
+                <text x="735" y="56" fill="#fff" font-size="12.5" font-weight="bold" text-anchor="middle">3 × MG996R Servos + IR Sensor</text>
+                <text x="735" y="76" fill="#fdba74" font-size="11" text-anchor="middle">Push 1 + Push 2 + Diverter Gate 3</text>
+                <text x="735" y="98" fill="#fca5a5" font-size="10" text-anchor="middle">Peak 2.5A each (Isolated from Mega!)</text>
+
+                <!-- Motors Output -->
+                <path d="M 490 186 L 585 186" fill="none" stroke="#ef4444" stroke-width="3.5"/>
+                <rect x="585" y="138" width="300" height="72" rx="8" fill="#1e293b" stroke="#10b981" stroke-width="2"/>
+                <text x="735" y="166" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">2 × GB37-520 Motors + Turntable + LED</text>
+                <text x="735" y="188" fill="#6ee7b7" font-size="10.5" text-anchor="middle">5000K Diffused Lighting • 10–15 cm/s</text>
+
+                <!-- Raspberry Pi 5 (8GB) + Arduino Mega 2560 -->
+                <rect x="470" y="232" width="195" height="46" rx="6" fill="#0f766e" stroke="#2dd4bf" stroke-width="2"/>
+                <text x="567" y="253" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">Arduino Mega 2560</text>
+                <text x="567" y="269" fill="#99f6e4" font-size="9.5" text-anchor="middle">PWM + IR Sensor + Motors</text>
+
+                <rect x="690" y="226" width="195" height="54" rx="6" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+                <text x="787" y="246" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">Raspberry Pi 5 (8GB)</text>
+                <text x="787" y="262" fill="#86efac" font-size="9.5" text-anchor="middle">YOLOv8n + PaddleOCR + Streamlit</text>
+                <text x="787" y="275" fill="#bae6fd" font-size="9" text-anchor="middle">CSI Pi Cam 3 + USB C920 + 27W PD</text>
+
+                <!-- USB Serial + PWM Signal Lines -->
+                <line x1="665" y1="255" x2="690" y2="255" stroke="#38bdf8" stroke-width="3"/>
+                <path d="M 567 232 L 567 98 L 585 98" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+                <path d="M 470 255 L 445 255 L 445 244" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+              </svg>
+            </div>
+            <p class="blueprint-caption">
+              ملاحظة أمان حرجة: أسلاك التغذية الحمراء للسيرفوهات الـ 3 تأتي حصراً من خرج الـ Buck Converter (5.5V–6V / 5A)، بينما يرسل الأردوينو إشارة التحكم (PWM) فقط مع ربط الأرضي المشترك (Common GND).
+            </p>
+          </div>
+
+          <div id="electronics-grid" class="why-grid" style="margin-bottom: 24px"></div>
+
+          <div class="blueprint-frame">
+            <h3 style="margin: 0 0 10px; color: #7dd3fc; font-size: 1.05rem">
+              المخطط الهندسي لتثبيت الكهرباء والتهوية داخل القاعدة (140 × 55 × 10 سم)
+            </h3>
+            <div class="blueprint-svg-wrap">
+              <svg viewBox="0 0 920 360" direction="ltr" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تخطيط تثبيت مكونات الكهرباء ومراوح التهوية داخل القاعدة">
+                <rect width="920" height="360" fill="#09101d"/>
+                <rect x="40" y="38" width="840" height="285" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+                <text x="460" y="25" fill="#7dd3fc" font-size="12.5" font-weight="bold" text-anchor="middle">140 × 55 × 10 cm BASE FLOORPLAN — MOUNTING COORDINATES &amp; AIRFLOW</text>
+                <rect x="28" y="128" width="16" height="90" rx="3" fill="#0284c7" stroke="#bae6fd"/>
+                <text x="16" y="175" fill="#7dd3fc" font-size="10" font-weight="bold" text-anchor="middle" transform="rotate(-90 16 175)">80mm INTAKE FAN</text>
+                <path d="M 48 173 L 115 173" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="4 3"/>
+                <rect x="876" y="96" width="16" height="90" rx="3" fill="#ea580c" stroke="#fed7aa"/>
+                <text x="905" y="142" fill="#fdba74" font-size="10" font-weight="bold" text-anchor="middle" transform="rotate(-90 905 142)">80mm EXHAUST FAN</text>
+                <path d="M 830 142 L 872 142" stroke="#f97316" stroke-width="2.5" stroke-dasharray="4 3"/>
+                <rect x="65" y="54" width="76" height="44" rx="4" fill="#1e293b" stroke="#94a3b8"/>
+                <text x="103" y="75" fill="#fff" font-size="10" font-weight="bold" text-anchor="middle">AC 220V</text>
+                <text x="103" y="90" fill="#cbd5e1" font-size="9" text-anchor="middle">+ 10A Fuse</text>
+                <circle cx="95" cy="285" r="20" fill="#dc2626" stroke="#facc15" stroke-width="3"/>
+                <text x="95" y="289" fill="#fff" font-size="9.5" font-weight="bold" text-anchor="middle">E-STOP</text>
+                <rect x="135" y="120" width="145" height="98" rx="4" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+                <text x="207" y="160" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">12V 20A SMPS</text>
+                <text x="207" y="178" fill="#7dd3fc" font-size="10" text-anchor="middle">215 × 115 × 50 mm</text>
+                <text x="207" y="196" fill="#cbd5e1" font-size="9.5" text-anchor="middle">X=26 cm | M4 Bolts</text>
+                <rect x="310" y="142" width="76" height="58" rx="4" fill="#1e3a8a" stroke="#60a5fa"/>
+                <text x="348" y="168" fill="#fff" font-size="10.5" font-weight="bold" text-anchor="middle">Buck 5V/5A</text>
+                <text x="348" y="185" fill="#bfdbfe" font-size="9" text-anchor="middle">X=50 cm</text>
+                <rect x="405" y="140" width="72" height="62" rx="4" fill="#7f1d1d" stroke="#f87171"/>
+                <text x="441" y="168" fill="#fff" font-size="10.5" font-weight="bold" text-anchor="middle">L298N</text>
+                <text x="441" y="185" fill="#fecaca" font-size="9" text-anchor="middle">X=66 cm</text>
+                <rect x="492" y="144" width="60" height="54" rx="4" fill="#581c87" stroke="#c084fc"/>
+                <text x="522" y="168" fill="#fff" font-size="9.5" font-weight="bold" text-anchor="middle">TT Driver</text>
+                <text x="522" y="185" fill="#e9d5ff" font-size="9" text-anchor="middle">X=80 cm</text>
+                <rect x="310" y="255" width="205" height="32" rx="4" fill="#1e293b" stroke="#f59e0b"/>
+                <text x="412" y="275" fill="#fcd34d" font-size="10.5" font-weight="bold" text-anchor="middle">Common GND &amp; Power Busbar (X=58 cm)</text>
+                <rect x="568" y="54" width="8" height="252" fill="#f59e0b"/>
+                <text x="562" y="180" fill="#fcd34d" font-size="10" font-weight="bold" text-anchor="middle" transform="rotate(-90 562 180)">THERMAL / EMI BAFFLE (X=87 cm)</text>
+                <rect x="598" y="158" width="112" height="62" rx="4" fill="#115e59" stroke="#2dd4bf" stroke-width="1.5"/>
+                <text x="654" y="185" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">Arduino Mega 2560</text>
+                <text x="654" y="203" fill="#99f6e4" font-size="9.5" text-anchor="middle">X=98 cm | M3 Standoffs</text>
+                <rect x="730" y="72" width="115" height="72" rx="4" fill="#14532d" stroke="#4ade80" stroke-width="2"/>
+                <text x="787" y="100" fill="#fff" font-size="11" font-weight="bold" text-anchor="middle">Raspberry Pi 5 (8GB)</text>
+                <text x="787" y="117" fill="#86efac" font-size="9.5" text-anchor="middle">+ Active Cooler + 27W PD</text>
+                <text x="787" y="133" fill="#bbf7d0" font-size="9" text-anchor="middle">X=116 cm | M2.5 Standoffs</text>
+              </svg>
+            </div>
+            <p class="blueprint-caption">
+              طريقة التثبيت العملية: ثبّت جميع البوردات على فواصل نحاسية (Brass Standoffs 10 مم) لمنع التلامس الكهربائي والسماح بمرور الهواء تحتها. ضع حاجز العزل الأكريليك عند X=87 سم، ومروحة سحب 80 مم على الجنب الأيسر أمام الـ 12V 20A SMPS، ومروحة طرد 80 مم على الجنب الأيمن خلف الـ Raspberry Pi 5.
+            </p>
+          </div>
+
+          <h3 style="margin: 28px 0 12px; font-size: 1.25rem">
+            توصيلات كل مكون لوحده بدقة التفصيل (بنّة ببنّة + الشكل والتثبيت)
+          </h3>
+          <div id="wiring-details-grid" class="why-grid" style="margin-bottom: 24px"></div>
+
+          <div class="specs-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>المكون / الطرف المصدر</th>
+                  <th>يتصل بـ (الهدف)</th>
+                  <th>لون السلك ومقاسه</th>
+                  <th>الجهد والوظيفة الدقيقة</th>
+                </tr>
+              </thead>
+              <tbody class="tabular-nums">
+                <tr>
+                  <td><strong>فيشة AC 220V (L / N)</strong></td>
+                  <td>الفيوز 10A ← مفتاح الباور ← 12V 20A SMPS (L / N)</td>
+                  <td>بني / أزرق (1.5 مم)</td>
+                  <td>تغذية الدخل الرئيسية 220V AC للباور سبلاي</td>
+                </tr>
+                <tr>
+                  <td><strong>SMPS (+V 12V) → E-STOP (NC)</strong></td>
+                  <td>L298N (12V IN) + Buck (IN+) + LED 5000K</td>
+                  <td>أحمر (1.5 مم)</td>
+                  <td>12V DC عالية الأمبير (يفصلها E-STOP فوراً عند الطوارئ)</td>
+                </tr>
+                <tr>
+                  <td><strong>Buck Converter OUT+ (5.5V)</strong></td>
+                  <td>أطراف الطاقة الحمراء للـ 3 سيرفوهات MG996R</td>
+                  <td>برتقالي/أحمر (1.0 مم)</td>
+                  <td>5.5V–6.0V بقدرة 5A (تغذية معزولة عن الأردوينو)</td>
+                </tr>
+                <tr>
+                  <td><strong>Common GND Busbar</strong></td>
+                  <td>SMPS (-V) + Buck (OUT-) + L298N + Mega GND + Pi 5</td>
+                  <td>أسود (1.5 مم)</td>
+                  <td>أرضي مشترك موحّد لمنع تذبذب إشارات PWM</td>
+                </tr>
+                <tr>
+                  <td><strong>L298N (OUT1/2 &amp; OUT3/4)</strong></td>
+                  <td>موتور السير 1 (GB37-520) + موتور السير 2</td>
+                  <td>أحمر / أسود (1.0 مم)</td>
+                  <td>12V PWM للتحكم في السرعة والاتجاه أمام/خلف</td>
+                </tr>
+                <tr>
+                  <td><strong>Arduino Mega (D9, D10, D11)</strong></td>
+                  <td>الطرف البرتقالي (Signal) لسيرفو 1 و2 و3</td>
+                  <td>برتقالي/أصفر (Jumper)</td>
+                  <td>إشارة PWM دقيقة لفتح وإغلاق الأذرع</td>
+                </tr>
+                <tr>
+                  <td><strong>Arduino Mega (D2, D5, D6, D22..29)</strong></td>
+                  <td>حساس IR (D2) + L298N (ENA/B, IN1..4) + TT Driver</td>
+                  <td>ملون (Signal Jumpers)</td>
+                  <td>قراءة الحساس + تشغيل وإيقاف السيور والصينية</td>
+                </tr>
+                <tr>
+                  <td><strong>Raspberry Pi 5 (8GB)</strong></td>
+                  <td>Pi Cam 3 (CSI 22-pin) + Logitech C920 (USB 3) + Mega (USB)</td>
+                  <td>كابل شريطي + USB</td>
+                  <td>تغذية Pi 5 مستقلة 5V/5A USB-C PD (27W)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Components Catalog with Real Photos -->
+      <section id="components" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">11 مكوناً بصور واقعية دقيقة</span>
+              <h2 class="section-title">المكونات: شكلها الحقيقي، فائدتها، تركيبها، وما تقوله للبائع</h2>
+              <p class="section-desc">
+                صور استوديو واضحة لكل أداة في قائمة الأدوات، مع الكمية المطلوبة، طريقة التركيب في
+                السير، والسعر الاسترشادي في السوق المصري، وجملة جاهزة للنسخ عند الشراء.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-toolbar">
+            <div class="tabs-bar" style="margin-bottom: 0" role="group" aria-label="تصفية المكونات">
+              <button type="button" class="tab-btn active" data-comp-cat="all">الكل (11)</button>
+              <button type="button" class="tab-btn" data-comp-cat="frame">هيكل وأكريليك</button>
+              <button type="button" class="tab-btn" data-comp-cat="motion">بكرات وحزام وبلي</button>
+              <button type="button" class="tab-btn" data-comp-cat="motors">مواتير وسيرفو</button>
+              <button type="button" class="tab-btn" data-comp-cat="hardware">تثبيت ومسامير</button>
+            </div>
+            <div class="search-box">
+              <label for="comp-search" class="skip-link">ابحث عن أداة</label>
+              <input
+                id="comp-search"
+                type="search"
+                placeholder="ابحث باسم الأداة (مثل: كابلنج، 608ZZ، سيرفو...)"
+                aria-label="ابحث باسم الأداة"
+              />
+            </div>
+          </div>
+
+          <div id="components-grid" class="components-grid"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: Belt Guide, Assembly Steps & Workflow -->
+      <section id="assembly" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">دليل التنفيذ خطوة بخطوة</span>
+              <h2 class="section-title">تجهيز الحزام المطاطي + التجميع الميكانيكي من الألف للياء</h2>
+              <p class="section-desc">
+                اتبع الترتيب الميكانيكي التالي لضمان استقامة البكرات، منع انحراف الحزام جانبياً،
+                وتطابق الارتفاعات مع تيم 3 وتيم 4.
+              </p>
+            </div>
+            <span id="assembly-progress-text" class="badge badge-green tabular-nums"
+              >أنجزت 0 من 5 خطوات تركيب</span
+            >
+          </div>
+
+          <div class="two-col-cards" style="margin-bottom: 28px">
+            <article class="info-card">
+              <h3>دليل الحزام المطاطي: لماذا نشتري 2.6 متر × 23 سم؟</h3>
+              <p>
+                مع تعديل مقاسات السيرين (50×25 سم و60×25 سم) وعرض الحزام 23 سم، يحتاج السير الأول
+                محيطاً حوالي 102–105 سم، والسير الثاني يحتاج محيطاً حوالي 122–125 سم (الإجمالي
+                ~225–230 سم)، فنشتري 2.6 متر بعرض 23 سم ليتبقى ~30 سم كهامش أمان للقص واللحام.
+                <br /><br />
+                <strong>الطريقة الأسهل (اللحام الحراري في المحل):</strong> جمّع هيكل السيرين
+                بالبكرات أولاً، وقِس المحيط بالضبط بخيط أو مازورة، وأعطِ المقاسين لمحل السيور في
+                السبتية ليلحمهم لك على المكنة الحرارية فتستلمهم مقفولين كالجاهز تماماً دون أي مطب.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>الطريقة الثانية: القص واللحام بنفسك (4 خطوات دقيقة)</h3>
+              <p>
+                (1) ضع البكرة المتحركة في منتصف مجرى الشد البيضاوي ليظل لديك مساحة للشد والإرخاء.
+                <br />(2) لف السير حول البكرتين وهو مشدود خفيفاً لأخذ المقاس بالمليمتر، واقطعه بقطر
+                حاد ومسطرة معدنية بزاوية قائمة 100% (أي ميلان يجعل السير ينحرف جانبياً). <br />(3)
+                ضع الطرفين متقابلين تماماً دون تراكب، اقلب السير على ظهره، والصق من أسفلهما شريط
+                قماش قوي أو جلد رفيع (23 × 4 سم) بغراء مرن قوي (باتكس أحمر أو كلة كاوتشوك) واضغط
+                عليه بثقل لمدة ساعة. <br />(4) ركّب السير على البكرتين وشد مسمارَي M5 بالتساوي.
+              </p>
+            </article>
+          </div>
+
+          <div class="two-col-cards">
+            <div>
+              <h3 style="margin-top: 0">خطوات التجميع الميكانيكي (قائمة تحقق تفاعلية)</h3>
+              <div id="assembly-steps-list" class="step-list"></div>
+            </div>
+            <div>
+              <h3 style="margin-top: 0">دورة العمل الكاملة (5 خطوات بدون أي حساسات)</h3>
+              <div id="workflow-list" class="step-list"></div>
+            </div>
+          </div>
+
+          <div class="callout callout-danger">
+            <h3>سر نجاح الانتقال السلس (3 قواعد لا تتنازل عنها)</h3>
+            <p style="margin: 0">
+              (1) التدرج الدائم لأسفل بمقدار 2 مم (25.0 ← 24.8 ← 24.6 سم، أي 15.0 ← 14.8 ← 14.6 سم فوق القاعدة) حتى لا تصطدم العلبة بأي
+              حافة مرتفعة. (2) تركيب شفتَي انزلاق من الأكريليك الأملس سمك 1.5 مم بحافة مشطوفة تمتد
+              من أعلى نقطة في البكرة حتى مسافة 1–2 مم قبل حافة المنصة. (3) التأكد من أن ذراع سيرفو
+              2 (طول 20–22 سم، مغطى بطبقة فوم رفيعة عند الطرف) أقل ارتفاعاً من قوس الكاميرات حتى لا
+              يصطدم به.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: 7 Critical Corrections & CV Tricks -->
+      <section id="corrections" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">مراجعة الملف الأصلي قبل الشراء</span>
+              <h2 class="section-title">7 تصحيحات هندسية حاسمة + تريكات الرؤية الحاسوبية</h2>
+              <p class="section-desc">
+                نقاط اكتُشفت أثناء المراجعة الهندسية الدقيقة ويجب الالتزام بها فوراً قبل شراء
+                الخامات أو تقطيع الليزر.
+              </p>
+            </div>
+          </div>
+
+          <div id="corrections-grid" class="corrections-grid"></div>
+
+          <div class="callout callout-info">
+            <h3>تريكات هندسية لنجاح الرؤية الحاسوبية (Computer Vision)</h3>
+            <p style="margin: 0">
+              <strong>• منع اللمعان (Anti-Glare):</strong> إذا كان الأكريليك المتاح لامعاً، رُشّه
+              بطبقة سبراي أسود مط (Matte Black)، لأن الانعكاسات الضوئية تشوّش خوارزميات قراءة النصوص
+              (OCR) واكتشاف العلب.
+              <br /><strong>• إضاءة موحدة بدون ظلال:</strong> نسّق مع تيم 3 لتركيب شريط LED أبيض
+              (5000K) مغطى بمشتّت ضوء (Diffuser أو ورق زبدة) لتوزيع الإضاءة بالتساوي ومنع الظلال
+              الحادة حول علبة الدواء.
+              <br /><strong>• تثبيت المسار:</strong> الحواف الجانبية بارتفاع 1.5 سم تضمن بقاء العلبة
+              في منتصف كادر الكاميرا طوال حركتها دون حجب بيانات الجانب.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Egypt Shopping Guide & Budget Calculator -->
+      <section id="shopping" class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">الأسعار التقديرية وأماكن الشراء في مصر</span>
+              <h2 class="section-title">حاسبة التكلفة التفاعلية + دليل المحلات والبدائل</h2>
+              <p class="section-desc">
+                حاسبة الميزانية المحدثة وفق المقاسات الجديدة (قاعدة 140×55 سم، السير 1: 50×25 سم،
+                السير 2: 60×25 سم، حزام 23 سم) مع إمكانية إضافة باقة الكهرباء الكاملة (باور سبلاي
+                12V + Buck 5A + L298N + Arduino).
+              </p>
+            </div>
+            <button id="btn-print-guide" type="button" class="btn btn-outline-light">
+              🖨 طباعة قائمة الشراء
+            </button>
+          </div>
+
+          <div class="calc-panel">
+            <div class="calc-grid">
+              <div class="calc-field">
+                <label for="calc-frame">خامة جسم السيرين (تقطيع الليزر 5 مم)</label>
+                <select id="calc-frame">
+                  <option value="acrylic" selected>أكريليك أسود مط 5 مم (مظهر احترافي)</option>
+                  <option value="mdf">خشب MDF أسود مط 5 مم (أوفر سعراً)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="calc-motor">نوع موتور السير (2 موتور 12V)</label>
+                <select id="calc-motor">
+                  <option value="520" selected>GB37-520 (عمود 6 مم — عزم أعلى)</option>
+                  <option value="370">JGA25-370 (عمود 4 مم — اقتصادي)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="calc-belt">خامة الحزام المطاطي (2.6 متر × 23 سم)</label>
+                <select id="calc-belt">
+                  <option value="pvc" selected>سير نقل PVC أسود مط (السبتية)</option>
+                  <option value="alt">بديل المحافظات (جلد مطفي 1.5 مم / سير مشاية)</option>
+                </select>
+              </div>
+              <div class="calc-field">
+                <label for="calc-elec">باقة الكهرباء والتحكم</label>
+                <select id="calc-elec">
+                  <option value="yes" selected>شاملة (12V PSU + Buck 5A + L298N + Arduino)</option>
+                  <option value="no">بدون الكهرباء (ميكانيكا فقط)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="calc-summary">
+              <div>
+                <span style="display: block; font-size: 0.85rem; color: #94a3b8"
+                  >التكلفة التقديرية المتوقعة للنظام بالكامل</span
+                >
+                <span id="calc-total-value" class="calc-total tabular-nums">3,300 – 3,670 ج.م</span>
+              </div>
+              <div id="calc-compat-note" class="compat-alert">
+                تنبيه التوافق لموتور GB37-520: اطلب كابلنج 6 مم → 8 مم، وبراكت L-Bracket مقاس 37 مم.
+              </div>
+            </div>
+          </div>
+
+          <div class="specs-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>مجموعة المكونات</th>
+                  <th>المحلات والأماكن الموصى بها في مصر</th>
+                  <th>ملاحظات سريعة للشراء</th>
+                </tr>
+              </thead>
+              <tbody id="suppliers-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Real 3D Printing (.STL) & Laser Cutting (.DXF) Export Studio -->
+      <section id="cad-export" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-eyebrow">ملفات CAD جاهزة للتنفيذ الفعلي</span>
+              <h2 class="section-title">استوديو الطباعة ثلاثية الأبعاد (.STL) وتقطيع الليزر (.DXF)</h2>
+              <p class="section-desc">
+                عاين الأجزاء ثلاثية الأبعاد على طابعة 3D (220×220 مم)، وحمّل ملفات
+                <span class="ltr-inline">.STL</span> جاهزة لبرامج Cura / PrusaSlicer / Bambu،
+                وملفات <span class="ltr-inline">.DXF</span> بالمليمتر جاهزة لورشة تقطيع الليزر.
+              </p>
+            </div>
+          </div>
+
+          <div class="tabs-bar" role="tablist" aria-label="اختر مجسم للطباعة 3D">
+            <button type="button" class="tab-btn active" data-stl-part="servoBracket">
+              حامل السيرفو 40×20 مم (.STL)
+            </button>
+            <button type="button" class="tab-btn" data-stl-part="centeringDisc">
+              فلانشة سنترة PVC 8 مم (.STL)
+            </button>
+            <button type="button" class="tab-btn" data-stl-part="tensionBlock">
+              بلوك شدّاد بلي 608ZZ (.STL)
+            </button>
+            <button type="button" class="tab-btn" data-stl-part="pusherArm">
+              ذراع دفع سيرفو 2 بطول 220 مم (.STL)
+            </button>
+          </div>
+
+          <div class="cad-grid">
+            <div class="cad-preview-card">
+              <div
+                id="stl-preview-canvas"
+                role="application"
+                aria-label="معاينة مجسم الطباعة ثلاثية الأبعاد"
+              ></div>
+              <div class="inspector-bar">
+                <span id="stl-filename-badge" class="ltr-inline" style="font-size: 0.84rem; color: #7dd3fc"
+                  >MG996R_Servo_Bracket_40x20mm.stl</span
+                >
+                <button id="btn-download-stl" type="button" class="btn btn-primary">
+                  ⬇ تحميل ملف الطباعة (.STL)
+                </button>
+              </div>
+            </div>
+
+            <div class="cad-panel">
+              <div>
+                <h3 id="stl-part-title" style="margin: 0 0 6px; font-size: 1.12rem">
+                  حامل سيرفو MG996R بفتحة 40×20 مم
+                </h3>
+                <p id="stl-part-desc" style="margin: 0; font-size: 0.9rem; color: var(--text-secondary)"></p>
+              </div>
+
+              <div class="slicer-specs">
+                <div class="slicer-spec-box">
+                  <span>الأبعاد بالمليمتر</span>
+                  <strong id="stl-spec-dims" class="tabular-nums">64 × 38 × 6 مم</strong>
+                </div>
+                <div class="slicer-spec-box">
+                  <span>الخامة الموصى بها</span>
+                  <strong id="stl-spec-mat">PLA+ أو PETG</strong>
+                </div>
+                <div class="slicer-spec-box">
+                  <span>نسبة الحشو (Infill)</span>
+                  <strong id="stl-spec-infill" class="tabular-nums">35% – 40%</strong>
+                </div>
+                <div class="slicer-spec-box">
+                  <span>ارتفاع الطبقة والدعامات</span>
+                  <strong id="stl-spec-layer">0.20 مم • بدون دعامات</strong>
+                </div>
+              </div>
+
+              <div>
+                <strong style="display: block; margin-bottom: 10px; font-size: 0.94rem">
+                  تحميل ملفات تقطيع الليزر (.DXF) جاهزة للورشة بالمليمتر:
+                </strong>
+                <div class="dxf-buttons-grid">
+                  <button type="button" class="btn btn-outline-light" data-dxf-dl="conv1">
+                    ⬇ لوح السير 1 (500×165 مم)
+                  </button>
+                  <button type="button" class="btn btn-outline-light" data-dxf-dl="conv2">
+                    ⬇ لوح السير 2 (600×161 مم)
+                  </button>
+                  <button type="button" class="btn btn-outline-light" data-dxf-dl="centeringDisc">
+                    ⬇ فلانشات PVC (Ø35.5 مم)
+                  </button>
+                  <button type="button" class="btn btn-outline-light" data-dxf-dl="servoBracket">
+                    ⬇ لوحة السيرفو 40×20 مم
+                  </button>
+                  <button type="button" class="btn btn-outline-light" data-dxf-dl="baseLayout" style="grid-column: 1 / -1">
+                    ⬇ مخطط قاعدة الكهرباء والتهوية (1400×550 مم)
+                  </button>
+                </div>
+                <p id="cad-dl-status" aria-live="polite" style="margin: 10px 0 0; font-size: 0.84rem; color: var(--status-success); font-weight: 700"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>PHARMASORT v3.0</strong> — الدليل الهندسي الشامل لنظام السيور والدفع والفرز (تيم
+          السيور)
+        </div>
+        <div>الأبعاد المعتمدة بالمليمتر والسنتيمتر • متوافق مع تيم 3 وتيم 4</div>
+      </div>
+    </footer>
+
+    <!-- Image Lightbox Modal -->
+    <dialog id="img-lightbox" class="lightbox" aria-labelledby="lightbox-title">
+      <div class="lightbox-head">
+        <strong id="lightbox-title">معاينة الأداة</strong>
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="إغلاق">
+          إغلاق ✕
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+      </div>
+    </dialog>
+
+    <script src="assets/js/three.min.js"></script>
+    <script src="assets/js/OrbitControls.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/simulator3d.js"></script>
+    <script src="assets/js/part-inspector3d.js"></script>
+    <script src="assets/js/cad-exporter.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
