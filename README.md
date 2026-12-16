@@ -20,7 +20,7 @@
   <strong>Zero-Human-Intervention Pharmaceutical Sorting</strong> · 360° Turntable Vision · Bilingual Arabic/English OCR · Strict <code>≤ 70%</code> Medical Fail-Safe · Real-Time Wi-Fi SCADA Dashboard
 </p>
 
-[📖 Arabic Research (PDF)](research/PharmaSort_v3_Arabic_Research.pdf) · [📝 Research (Word)](research/PharmaSort_v3_Arabic_Research.docx) · [👥 Team Showcase](team/README.md) · [🧊 3D Simulator](simulation_3d/index.html) · [🖨️ 3D-Print STLs](cad_3d_print/README.md) · [📋 Arabic Summary](docs/PHARMASORT_PROJECT_SUMMARY.md)
+[📖 Arabic Research (PDF)](research/PharmaSort_v3_Arabic_Research.pdf) · [📝 Research (Word)](research/PharmaSort_v3_Arabic_Research.docx) · [👥 Team Showcase](team/README.md) · [💰 Budget & BOM](budget/README.md) · [🧊 3D Simulator](simulation_3d/index.html) · [🖨️ 3D-Print STLs](cad_3d_print/README.md) · [📋 Arabic Summary](docs/PHARMASORT_PROJECT_SUMMARY.md)
 
 </div>
 
