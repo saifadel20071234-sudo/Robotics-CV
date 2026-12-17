@@ -17,9 +17,11 @@
       - IN2 = D49
       - ENB = D4   (PWM احتياطي)
 
-   3) المنصة الدوارة 360° (Stepper Motor على RAMPS v1.4):
-      - لو الدرايفر البنفسجي راكب على E0 (زي الصورة): STEP=26, DIR=28, EN=24
-      - لو الدرايفر راكب على Z: غيّر TURNTABLE_USE_E0 إلى false (STEP=46, DIR=48, EN=A8)
+   3) المنصة الدوارة 360° (Stepper Motor على RAMPS v1.4 — هيدر 2B / 2A / 1A / 1B):
+      - الدرايفر (A4988 / DRV8825) راكب على سوكت E0، وموتور الستيبر واصل على الـ 4 بنات (2B, 2A, 1B, 1A) فوق السوكت:
+        STEP=26, DIR=28, EN=24 (TURNTABLE_SOCKET_E0 = 1)
+      - لو الدرايفر راكب على Z: استخدم 2، ولو على X: 3، ولو على Y: 4، ولو على E1: 5
+      - لو اتجاه الدوران معكوس بسبب ترتيب 1B/1A، غيّر TURNTABLE_CW_LEVEL من HIGH إلى LOW
 
    4) الـ 3 سيرفوهات (سلك الإشارة البرتقالي على AUX-4، والكهرباء +/- من الباور/Buck):
       - سيرفو 1 (زق دخول للمنصة)  : D16
@@ -48,19 +50,31 @@ const uint8_t M2_IN1_PIN = 47;   // D47
 const uint8_t M2_IN2_PIN = 49;   // D49
 const uint8_t M2_ENB_PIN = 4;    // D4  (PWM)
 
-// --- 360° Turntable Stepper on RAMPS v1.4 ---
-// true  = E0 socket (matches purple DRV8825 in your RAMPS photo: STEP=26, DIR=28, EN=24)
-// false = Z  socket (STEP=46, DIR=48, EN=A8)
-#define TURNTABLE_USE_E0 true
+// --- 360° Turntable Stepper on RAMPS v1.4 (2B / 2A / 1A / 1B header) ---
+// Socket selector: 1 = E0 (default, matches RAMPS photo), 2 = Z, 3 = X, 4 = Y, 5 = E1
+#define TURNTABLE_SOCKET 1
+const uint8_t TURNTABLE_CW_LEVEL = HIGH;  // غيّرها إلى LOW لو لف عكس الاتجاه المطلوب
 
-#if TURNTABLE_USE_E0
+#if TURNTABLE_SOCKET == 1      // E0 (STEP=26, DIR=28, EN=24)
 const uint8_t PLAT_STEP_PIN = 26;
 const uint8_t PLAT_DIR_PIN  = 28;
 const uint8_t PLAT_EN_PIN   = 24;
-#else
+#elif TURNTABLE_SOCKET == 2    // Z (STEP=46, DIR=48, EN=A8)
 const uint8_t PLAT_STEP_PIN = 46;
 const uint8_t PLAT_DIR_PIN  = 48;
 const uint8_t PLAT_EN_PIN   = A8;
+#elif TURNTABLE_SOCKET == 3    // X (STEP=A0, DIR=A1, EN=38)
+const uint8_t PLAT_STEP_PIN = A0;
+const uint8_t PLAT_DIR_PIN  = A1;
+const uint8_t PLAT_EN_PIN   = 38;
+#elif TURNTABLE_SOCKET == 4    // Y (STEP=A6, DIR=A7, EN=A2)
+const uint8_t PLAT_STEP_PIN = A6;
+const uint8_t PLAT_DIR_PIN  = A7;
+const uint8_t PLAT_EN_PIN   = A2;
+#else                          // E1 (STEP=36, DIR=34, EN=30)
+const uint8_t PLAT_STEP_PIN = 36;
+const uint8_t PLAT_DIR_PIN  = 34;
+const uint8_t PLAT_EN_PIN   = 30;
 #endif
 
 // --- 3× Servos on RAMPS AUX-4 (D16, D17, D23) ---
@@ -201,7 +215,8 @@ void stopAllMotors(bool cutTurntableHold) {
 void rotateTurntableSteps(long steps, bool clockwise) {
   if (state == STATE_ESTOP || steps <= 0) return;
   setTurntableEnable(true);
-  digitalWrite(PLAT_DIR_PIN, clockwise ? HIGH : LOW);
+  uint8_t dirLevel = clockwise ? TURNTABLE_CW_LEVEL : (TURNTABLE_CW_LEVEL == HIGH ? LOW : HIGH);
+  digitalWrite(PLAT_DIR_PIN, dirLevel);
   delayMicroseconds(10);
 
   for (long i = 0; i < steps; i++) {
