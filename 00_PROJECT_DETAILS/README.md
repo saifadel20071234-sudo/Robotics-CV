@@ -8,7 +8,7 @@
 [![Tests](https://img.shields.io/badge/Pytest-52%2F52%20Passing-22C55E?style=for-the-badge)](../tests/)
 [![RPi5](https://img.shields.io/badge/Raspberry%20Pi%205-Auto--Start%20Verified-A22846?style=for-the-badge)](../pharmasort_pi_controller.py)
 
-<img src="../assets/pharmasort_v3_3d_studio.jpg" alt="PharmaSort v3.0 Studio Render" width="85%" />
+<img src="../assets/pharmasort_v3_real_machine.jpg" alt="PharmaSort v3.0 Real Physical Machine" width="85%" />
 
 </div>
 

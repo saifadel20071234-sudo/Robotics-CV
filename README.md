@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="assets/pharmasort_v3_3d_studio.jpg" alt="PharmaSort v3.0 3D Studio Render" width="90%" />
+<img src="assets/pharmasort_v3_real_machine.jpg" alt="PharmaSort v3.0 Real Physical Machine" width="90%" />
 
 <p>
   <strong>Zero-Human-Intervention Pharmaceutical Sorting</strong> · 360° Turntable Vision · Bilingual Arabic/English OCR · Strict <code>≤ 70%</code> Medical Fail-Safe · Real-Time Wi-Fi SCADA Dashboard
